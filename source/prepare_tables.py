@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Convert the source formats into the exact 0.6.1 analysis tables."""
+"""Convert the source formats into the exact 0.6.2 analysis tables."""
 import csv
 import gzip
 import hashlib

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Rebuild the 0.6.1 inputs from source files without overwriting input/."""
+"""Rebuild the 0.6.2 inputs from source files without overwriting input/."""
 import argparse
 from contextlib import nullcontext
 import gzip
@@ -35,7 +35,7 @@ def sha256(path):
 def checked(path, spec):
     require(path.is_file(), "Missing source: " + str(path))
     require(path.stat().st_size == spec["bytes"] and sha256(path) == spec["sha256"],
-            "Source differs from the 0.6.1 snapshot: " + str(path) +
+            "Source differs from the 0.6.2 snapshot: " + str(path) +
             ". Check the repository item and download version in DOWNLOADS.md.")
 
 
@@ -46,7 +46,7 @@ def obtain(path, item):
     try:
         with TemporaryDirectory(dir=path.parent) as tmp:
             part = Path(tmp)/path.name
-            request = Request(url, headers={"User-Agent":"ANAMMOX_correlation_analysis/0.6.1"})
+            request = Request(url, headers={"User-Agent":"ANAMMOX_correlation_analysis/0.6.2"})
             with urlopen(request, timeout=120) as r, part.open("wb") as f:
                 require(r.geturl().startswith(PUBLIC), "Unexpected redirect")
                 for block in iter(lambda: r.read(1024*1024), b""):
@@ -148,14 +148,14 @@ def get_counts(args, items, work):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--version", action="version", version="ANAMMOX_correlation_analysis 0.6.1")
+    p.add_argument("--version", action="version", version="ANAMMOX_correlation_analysis 0.6.2")
     p.add_argument("--raw",type=Path,default=ROOT/"raw",help="Folder holding the five original files")
-    p.add_argument("--download",action="store_true",help="Fetch missing third-party files. Zhang data are bundled.")
-    p.add_argument("--check-zhang",action="store_true",help="Verify all 13 bundled Zhang files offline and exit")
+    p.add_argument("--download",action="store_true",help="Fetch missing third-party files. Supply Zhang data separately.")
+    p.add_argument("--check-zhang",action="store_true",help="Verify all 13 local Zhang files offline and exit")
     p.add_argument("--check-only",action="store_true",help="Verify original input files without conversion")
     p.add_argument("--run",action="store_true",help="Analyze the verified reconstruction instead of input/")
     z = p.add_mutually_exclusive_group()
-    z.add_argument("--zhang-fastq",nargs="?",const=DATA/"fastq",type=Path,help="Use bundled HiFi FASTQ.GZ or a supplied FASTQ directory. Requires R and dada2 for reconstruction.")
+    z.add_argument("--zhang-fastq",nargs="?",const=DATA/"fastq",type=Path,help="Use local HiFi FASTQ.GZ or a supplied FASTQ directory. Requires R and dada2 for reconstruction.")
     z.add_argument("--zhang-export",type=Path,help="Original zhang2026_asv_gtdb_taxonomy.csv")
     z.add_argument("--zhang-counts",type=Path,help="Existing zhang_counts_by_sequence.csv from source/zhang_reads.R")
     p.add_argument("--r-temp",type=Path,help="Optional writable ASCII-only parent folder for R staging")
@@ -218,7 +218,7 @@ def main():
         actual = {n:sha256(out/n) for n in fingerprints}
         mismatches = [n for n in fingerprints if actual[n]!=fingerprints[n]]
         require(not mismatches,"Rebuild differs from input hashes: "+", ".join(mismatches))
-        audit = {"version":"0.6.1", "zhang":mode, "taxonomy":"frozen sequence-keyed calls",
+        audit = {"version":"0.6.2", "zhang":mode, "taxonomy":"frozen sequence-keyed calls",
                  "verified_public_originals":[n for n in items if items[n]["download"]],
                  "verified_input_sha256":actual}
         (out/"audit.json").write_text(json.dumps(audit,indent=2),encoding="utf8")

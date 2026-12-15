@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Integrity and regression checks for the frozen 0.6.1 inputs and results."""
+"""Integrity and regression checks for the frozen 0.6.2 inputs and results."""
 from model import ROOT, R, D, Z, np, pd, load, read
 import hashlib, json
 def inputs():
@@ -59,6 +59,16 @@ def audit():
     assert np.isclose(row.spearman_rho,-.09849827,atol=1e-5)
     assert len(pd.read_csv(R/'evidence.csv'))==24
     assert len(pd.read_csv(R/'negative_evidence.csv')) == 7
+    t=pd.read_csv(R/'audit20.csv').set_index('genus')
+    assert len(t)==20 and set(t.index)==set(p.genus)
+    assert list(t[['relaxed_rho','rho','strict_rho','accession_rho','keren_level']].count())==[7,5,4,2,2]
+    assert set(t.index[t.q20<.05])=={'UBA5793'}
+    assert np.isclose(t.loc['Agriterribacter','keren_level'],-.813665,atol=1e-5)
+    r=pd.read_csv(R/'r220_sensitivity.csv')
+    assert len(r)==6 and np.isclose(r[(r.genus=='Paracoccus')&(r.boot==50)].rho.item(),-.73961,atol=1e-5)
+    assert len(pd.read_csv(R/'keren_dates.csv'))==55 and len(pd.read_csv(R/'common.csv'))==36
+    assert len(pd.read_csv(R/'midas_annotation_audit.csv'))==37983
+    print('PASS: 20 candidates, 7/5/4 cutoff estimates, 2 accession checks, 55 visits and 36 reference genera.')
     for ext in ['png', 'pdf']:
         for name in ['01_screen', '02_stability', '03_hybrid', '04_midas']:
             assert (ROOT/'figures'/f'{name}.{ext}').stat().st_size > 1000

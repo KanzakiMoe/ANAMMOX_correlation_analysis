@@ -87,7 +87,7 @@ def main():
     from catalogue import build
 
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", action="version", version="ANAMMOX_correlation_analysis 0.6.1")
+    parser.add_argument("--version", action="version", version="ANAMMOX_correlation_analysis 0.6.2")
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument('--check-inputs', action='store_true', help='Check 14 SHA-256 hashes only.')
     modes.add_argument('--verify', action='store_true', help='Check an existing analysis.')
@@ -105,11 +105,17 @@ def main():
         assoc.associations(loader=blocked, output=R/'blocked')
         print('Running sensitivity analyses and external comparisons...')
         run()
-        build()
     elif not (R/'candidates.csv').exists():
         parser.error('Run python run.py first to generate results.')
+    import os, subprocess, sys
+    if os.environ.get("ANAMMOX_RAW") and not args.plots_only:
+        subprocess.run([sys.executable,str(R.parent/"extend.py"),os.environ["ANAMMOX_RAW"]],check=True)
+    for file in ("midas_all_levels.csv","r220_sensitivity.csv","itag_relative120.csv","itag_relative140.csv"):
+        if not (R/file).is_file():
+            parser.error('Missing Figure 4 inputs. Run rebuild_062.py with local originals first.')
     from plots import draw
     draw()
+    build()
     audit()
 
 

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""ANAMMOX_correlation_analysis 0.6.1. Study-level association data and transformations."""
+"""ANAMMOX_correlation_analysis 0.6.2. Study-level association data and transformations."""
 import os
 for key in ('OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','OMP_NUM_THREADS'):
     os.environ[key]='1'

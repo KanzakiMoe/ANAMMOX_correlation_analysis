@@ -11,7 +11,11 @@ if errorlevel 1 goto fail
 :install
 ".venv\Scripts\python.exe" -m pip install -r requirements.txt
 if errorlevel 1 goto fail
-".venv\Scripts\python.exe" run.py
+if "%~1"=="" (
+  ".venv\Scripts\python.exe" run.py
+) else (
+  ".venv\Scripts\python.exe" rebuild_062.py %*
+)
 if errorlevel 1 goto fail
 echo Finished. Open results and figures.
 pause

@@ -56,16 +56,7 @@ def draw():
         ax.legend(frameon=False,fontsize=9)
     save('03_hybrid')
 
-    e=pd.read_csv(R/'external.csv')
-    f,(ax,b)=plt.subplots(1,2,figsize=(11.4,4.6),layout='constrained',gridspec_kw={'width_ratios':[1.12,1]})
-    sub=e[(e.comparison=='all_eligible')&e.spearman_rho.notna()].sort_values('spearman_rho')
-    z=e[e.genus=='Paracoccus'].iloc[[3,2,1,0]]
-    for k,q,labels,title in [(ax,sub,sub.genus,'A   Five matched genera'),(b,z,['Deepest library (596)','Activated sludge (488)','All eligible (596)','Selected subset (100)'],'B   Paracoccus by sample set')]:
-        k.axvline(0,color=navy,lw=.9);k.set_yticks(range(len(q)),labels,fontsize=10);k.tick_params(axis='y',length=0)
-        for j,r in enumerate(q.itertuples()):
-            x=r.spearman_rho;col=teal if x>0 else orange
-            k.barh(j,x,height=.43,color=col)
-            k.text(x+(.01 if x>0 else -.01),j,f'{x:.3f}',va='center',ha='left' if x>0 else 'right',fontsize=10)
-        k.set(title=title,xlabel='Between-plant Spearman ρ',xlim=(-.18,.34) if k==ax else (-.26,.035),ylim=(-.55,len(q)-.45))
-    save('04_midas')
+    from figure4 import make
+    make()
+
 if __name__=='__main__':draw()

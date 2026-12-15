@@ -1,0 +1,12 @@
+args <- commandArgs(TRUE)
+load(args[1])
+out <- "results"
+stopifnot(nrow(anammox)==762, length(unique(anammox$day))==6)
+write.csv(anammox[grepl("Brocadia",anammox$genome),],file.path(out,"mag_brocadia.csv"),row.names=FALSE)
+library(dada2)
+set.seed(622)
+v <- read.csv(file.path(out,"itag_variants.csv"),check.names=FALSE)
+ot <- read.csv("reconstructed/keren2020_otu_gtdb_taxonomy.csv")
+z <- assignTaxonomy(c(ot$sequence, v$sequence),args[2],minBoot=50,tryRC=TRUE,outputBootstraps=TRUE,multithread=6,verbose=TRUE)
+write.csv(data.frame(sequence=rownames(z$tax),z$tax,genus_boot=z$boot[,6],order_boot=z$boot[,4]),file.path(out,"itag_r220.csv"),row.names=FALSE)
+capture.output(sessionInfo(),file=file.path(out,"itag_Rsession.txt"))
