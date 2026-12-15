@@ -1,0 +1,74 @@
+{
+  "fastq/A0923_GBT25017.bc1015--bc1060.hifi_reads.fastq.gz": {
+    "bytes": 12798481,
+    "sha256": "6f52aa2fa4c987adb94802642f849a77af7d8d23d0474ae91ae37440f1e3d5a0",
+    "uncompressed_sha256": "3eaaf5f86363df87c13fea130f56b60d553bdb56c21df13395999a52c539d262",
+    "uncompressed_bytes": 175109353
+  },
+  "fastq/A1022_GBT25017.bc1020--bc1060.hifi_reads.fastq.gz": {
+    "bytes": 14641322,
+    "sha256": "dad798d40b727877a557563ce28bcf65338767a9a2eb8a0bb2d1d1d4bc0dcd08",
+    "uncompressed_sha256": "c0a512a1924d82e0b269fe791d1042aab21c83adadde8e9bdd905a518245afdb",
+    "uncompressed_bytes": 232702305
+  },
+  "fastq/B1022_GBT25017.bc1022--bc1060.hifi_reads.fastq.gz": {
+    "bytes": 15321928,
+    "sha256": "4ce546888507f8980cee52198d34846f1d5cf86eb5d3259ae70f030ca19395be",
+    "uncompressed_sha256": "3c957690c59458d9fa336ddf3c6e7303f257b4fc8f17b409f897d6b6360ede81",
+    "uncompressed_bytes": 225664714
+  },
+  "fastq/BLFloatedSludge_GBT25017.bc1024--bc1060.hifi_reads.fastq.gz": {
+    "bytes": 18025847,
+    "sha256": "1b5d53e7df8e7463dc61cb7a49e7b9b194469a08ca4592461cfd8525b44dcdca",
+    "uncompressed_sha256": "1e3b45b2caebdfe87efa7a079be720730b53777dc6773336c23ba691421bc767",
+    "uncompressed_bytes": 205136126
+  },
+  "fastq/Haru-A_GBT25003.bc1015--bc1101.hifi_reads.fastq.gz": {
+    "bytes": 30112690,
+    "sha256": "0bd8940c92d43f2e2e8baddc9a135086cb50f91f3b32afc03e1dcef68be23210",
+    "uncompressed_sha256": "0969af61a2a642839b437e3a0336f56f495644e1bbcffffc8777af09f3e6c982",
+    "uncompressed_bytes": 149787854
+  },
+  "fastq/Haru-B_GBT25003.bc1020--bc1101.hifi_reads.fastq.gz": {
+    "bytes": 32608636,
+    "sha256": "d4c35c981587424f0188cc8f1b859d45f148e5d0d32fd22f7df0eff69c56818e",
+    "uncompressed_sha256": "8bcf8b86286bb4041de1a66e76ea5ccd0431234a7aae4f63c9faf09fed02860c",
+    "uncompressed_bytes": 160422642
+  },
+  "fastq/Haru-LS_GBT25003.bc1008--bc1101.hifi_reads.fastq.gz": {
+    "bytes": 24238308,
+    "sha256": "4ff9e251c04ffe42686a63c0306efa6a9398dd0b352bfdc09a5d5ee86098279d",
+    "uncompressed_sha256": "03de2cdc955ff152e2a915315b4b9888dc40905d83e66ef183ec6b9eb93821fe",
+    "uncompressed_bytes": 120275843
+  },
+  "fastq/Haru-L_GBT25003.bc1012--bc1101.hifi_reads.fastq.gz": {
+    "bytes": 28730806,
+    "sha256": "3434e7b9e0abbb98c73bd9f4111a026e021eb7222fefc9ebb5ac48dcdb8dc9d3",
+    "uncompressed_sha256": "4468ed46d54fd802bb927709d0a5913f5cd0ae98a47bbe7fee81c03a942d91f3",
+    "uncompressed_bytes": 142716010
+  },
+  "fastq/TWTAerobic_GBT25017.bc1007--bc1062.hifi_reads.fastq.gz": {
+    "bytes": 26261701,
+    "sha256": "550d1b8a4652b0d7331755bc8dd5c4cd721426a5eda6cf1469334f2fba4d5b47",
+    "uncompressed_sha256": "5c8d9f2f160ffb6e021716fd30ea96ccd3652dafe8609e747d289a4ed85a179c",
+    "uncompressed_bytes": 272112799
+  },
+  "fastq/TWTAnaerobic_GBT25017.bc1005--bc1062.hifi_reads.fastq.gz": {
+    "bytes": 18462674,
+    "sha256": "a90129e9fc1b2a4dabe0ce203eb928c596568ef5f55abf08ba33884b7019483b",
+    "uncompressed_sha256": "0b422e461937bd9fbc8cbe770179ad73781763e072541abfb31750f21eb098a7",
+    "uncompressed_bytes": 197945372
+  },
+  "zhang2026_asv_gtdb_taxonomy.csv": {
+    "bytes": 9338030,
+    "sha256": "4132095354c2982e8e2a7e2dc4c12384ba6a025590e5b0d825f745823b46d6a7"
+  },
+  "zhang2026_gtdb_genus_table.csv": {
+    "bytes": 48181,
+    "sha256": "6fc17a871aca9fc91089503971c4f6d7d12e3a4e99faf6f040baf88253256fa1"
+  },
+  "zhang2026_gtdb_metadata.csv": {
+    "bytes": 1788,
+    "sha256": "9979cf79f6474b4d3af84c39053060e3124e3898c33a85fb88924fbb005d0390"
+  }
+}

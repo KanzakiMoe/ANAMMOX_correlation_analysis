@@ -1,0 +1,11 @@
+"sample_id","system","study_id","scale_or_salinity","sample_type","reactor_type","cohort_subgroup","brocadiales_reads","total_asv_reads","anammox_percent"
+"Zhang2026_A0923","Artificial","10.6342/NTU202600468","Lab-scale","Flocculent sludge","Enrichment reactor","Artificial enrichment",20,39148,0.0510881781955655
+"Zhang2026_A1022","Artificial","10.6342/NTU202600468","Lab-scale","Flocculent sludge","Enrichment reactor","Artificial enrichment",2565,57415,4.46747365670992
+"Zhang2026_B1022","Artificial","10.6342/NTU202600468","Lab-scale","Flocculent sludge","Enrichment reactor","Artificial enrichment",565,52920,1.067649281935
+"Zhang2026_BLFloatedSludge","Artificial","10.6342/NTU202600468","Lab-scale","Flocculent sludge","Enrichment reactor","Artificial enrichment",349,43916,0.794698970762365
+"Zhang2026_Haru-A","Artificial","10.6342/NTU202600468","Lab-scale","Flocculent sludge","Enrichment reactor","Artificial enrichment",67,37472,0.178800170794193
+"Zhang2026_Haru-B","Artificial","10.6342/NTU202600468","Lab-scale","Flocculent sludge","Enrichment reactor","Artificial enrichment",1390,42250,3.28994082840237
+"Zhang2026_Haru-L","Artificial","10.6342/NTU202600468","Pilot or full scale","Flocculent sludge","WWTP activated sludge","WWTP sludge",119,33808,0.351987695220066
+"Zhang2026_Haru-LS","Artificial","10.6342/NTU202600468","Pilot or full scale","Flocculent sludge","WWTP activated sludge","WWTP sludge",259,28604,0.90546776674591
+"Zhang2026_TWTAerobic","Artificial","10.6342/NTU202600468","Pilot or full scale","Flocculent sludge","WWTP activated sludge","WWTP sludge",16,58039,0.0275676700149899
+"Zhang2026_TWTAnaerobic","Artificial","10.6342/NTU202600468","Pilot or full scale","Flocculent sludge","WWTP activated sludge","WWTP sludge",6,42228,0.014208581983518

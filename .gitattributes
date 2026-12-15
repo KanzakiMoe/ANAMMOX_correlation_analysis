@@ -1,0 +1,20 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+*.cff text eol=lf
+*.bib text eol=lf
+# Preserve exact bytes checked by inputs.json on every platform.
+input/* -text
+candidate_names.txt -text
+evidence.txt -text
+references.txt -text
+source/*.tsv -text
+source/*.txt -text
+source/*.csv -text
+source/*.json -text
+*.R text eol=lf
+
+data/fastq/*.gz binary
+data/*.csv -text
+data/manifest.json -text

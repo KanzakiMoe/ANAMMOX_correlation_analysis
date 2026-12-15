@@ -1,0 +1,36 @@
+# Runtime output
+/results/
+/figures/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+.DS_Store
+Thumbs.db
+.env
+*.log
+*.zip
+.vscode/
+.idea/
+/reconstructed/
+/raw/
+/rebuild-work*/
+/work/
+*.hifi_reads.fastq
+zhang2026_asv_gtdb_taxonomy.csv
+zhang_counts_by_sequence.csv
+*.fastq
+*.fastq.gz
+*.fasta
+*.fa.gz
+*.tar.gz
+
+# Track the author's sequencing deposit and keep other local reads ignored.
+!/data/fastq/*.fastq.gz
+!/data/zhang2026_asv_gtdb_taxonomy.csv

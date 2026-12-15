@@ -1,0 +1,348 @@
+﻿sample_id,run_accession,system,scale_or_salinity,sample_type,reactor_type,clean_reads,source_reference,supplement_table,in_SRP108925,study_id,reactor_id,total_asv_reads,brocadiales_reads,anammox_percent,cohort_subgroup
+CQAMX-1,,Artificial,Lab-scale,Granular sludge,EGSB,71690.0,,S1,,10.1016/j.cej.2025.171958,,64024.0,17162.0,26.80557291015869,Wang2025 engineered
+CQAMX-2,,Artificial,Lab-scale,Granular sludge,EGSB,72121.0,,S1,,10.1016/j.cej.2025.171958,,65310.0,16768.0,25.674475578012554,Wang2025 engineered
+CQAMX-3,,Artificial,Lab-scale,Granular sludge,EGSB,124906.0,,S1,,10.1016/j.cej.2025.171958,,117123.0,55678.0,47.53805828061098,Wang2025 engineered
+CQAMX-4,,Artificial,Lab-scale,Granular sludge,EGSB,72914.0,,S1,,10.1016/j.cej.2025.171958,,64912.0,34229.0,52.73139018979541,Wang2025 engineered
+CQAMX-5,,Artificial,Lab-scale,Granular sludge,EGSB,69620.0,,S1,,10.1016/j.cej.2025.171958,,61554.0,23371.0,37.96828800727816,Wang2025 engineered
+CQAMX-6,,Artificial,Lab-scale,Granular sludge,MBR,57699.0,,S1,,10.1016/j.cej.2025.171958,,53376.0,11872.0,22.24220623501199,Wang2025 engineered
+CQAMX-7,,Artificial,Lab-scale,Granular sludge,MBR,68896.0,,S1,,10.1016/j.cej.2025.171958,,62765.0,18137.0,28.89667808491994,Wang2025 engineered
+CQAMX-8,,Artificial,Lab-scale,Granular sludge,MBR,40033.0,,S1,,10.1016/j.cej.2025.171958,,37061.0,9780.0,26.38892636464208,Wang2025 engineered
+CQAMX-9,,Artificial,Lab-scale,Granular sludge,EGSB,52240.0,,S1,,10.1016/j.cej.2025.171958,,30470.0,10371.0,34.03675746636036,Wang2025 engineered
+CQAMX-10,,Artificial,Lab-scale,Granular sludge,EGSB,57418.0,,S1,,10.1016/j.cej.2025.171958,,35117.0,20305.0,57.82099837685451,Wang2025 engineered
+CQAMX-11,,Artificial,Lab-scale,Granular sludge,EGSB,55954.0,,S1,,10.1016/j.cej.2025.171958,,34972.0,22625.0,64.69461283312364,Wang2025 engineered
+CQAMX-12,,Artificial,Lab-scale,Granular sludge,EGSB,53394.0,,S1,,10.1016/j.cej.2025.171958,,32937.0,12297.0,37.33491210492759,Wang2025 engineered
+CQAMX-13,,Artificial,Lab-scale,Granular sludge,EGSB,93737.0,,S1,,10.1016/j.cej.2025.171958,,68270.0,16658.0,24.40017577266735,Wang2025 engineered
+CQAMX-14,,Artificial,Lab-scale,Granular sludge,SBR,62351.0,,S1,,10.1016/j.cej.2025.171958,,43214.0,8563.0,19.815337622066924,Wang2025 engineered
+CQAMX-15,,Artificial,Lab-scale,Granular sludge,SBR,66312.0,,S1,,10.1016/j.cej.2025.171958,,46373.0,3248.0,7.0040756474672765,Wang2025 engineered
+CQAMX-16,,Artificial,Lab-scale,Granular sludge,SBR,80231.0,,S1,,10.1016/j.cej.2025.171958,,58173.0,16621.0,28.571674144362504,Wang2025 engineered
+CQAMX-17,,Artificial,Lab-scale,Granular sludge,SBR,63317.0,,S1,,10.1016/j.cej.2025.171958,,44869.0,8950.0,19.946956696159933,Wang2025 engineered
+CQAMX-18,,Artificial,Lab-scale,Granular sludge,EGSB,53312.0,,S1,,10.1016/j.cej.2025.171958,,38541.0,840.0,2.179497158869775,Wang2025 engineered
+CQAMX-19,,Artificial,Lab-scale,Granular sludge,EGSB,56587.0,,S1,,10.1016/j.cej.2025.171958,,39851.0,3645.0,9.146570976888912,Wang2025 engineered
+CQAMX-20,,Artificial,Lab-scale,Granular sludge,EGSB,43852.0,,S1,,10.1016/j.cej.2025.171958,,33781.0,6294.0,18.631775258281284,Wang2025 engineered
+CQAMX-21,,Artificial,Lab-scale,Granular sludge,EGSB,44173.0,,S1,,10.1016/j.cej.2025.171958,,34505.0,5943.0,17.223590783944356,Wang2025 engineered
+CQAMX-22,,Artificial,Lab-scale,Planktonic cells,SBR,42328.0,,S1,,10.1016/j.cej.2025.171958,,35805.0,1363.0,3.806730903505097,Wang2025 engineered
+CQAMX-23,,Artificial,Lab-scale,Planktonic cells,SBR,53399.0,,S1,,10.1016/j.cej.2025.171958,,43186.0,2715.0,6.286759598017876,Wang2025 engineered
+CQAMX-24,,Artificial,Lab-scale,Planktonic cells,SBR,47688.0,,S1,,10.1016/j.cej.2025.171958,,41076.0,597.0,1.453403447268478,Wang2025 engineered
+CQAMX-25,,Artificial,Lab-scale,Planktonic cells,SBR,54248.0,,S1,,10.1016/j.cej.2025.171958,,45520.0,710.0,1.5597539543057997,Wang2025 engineered
+CQAMX-26,,Artificial,Lab-scale,Granular sludge,EGSB,73496.0,,S1,,10.1016/j.cej.2025.171958,,63438.0,40866.0,64.41880261042277,Wang2025 engineered
+CQAMX-27,,Artificial,Lab-scale,Planktonic cells,MBR,60767.0,,S1,,10.1016/j.cej.2025.171958,,54481.0,5646.0,10.363245902241148,Wang2025 engineered
+CQAMX-28,,Artificial,Lab-scale,Planktonic cells,MBR,57461.0,,S1,,10.1016/j.cej.2025.171958,,49187.0,24838.0,50.49708256246569,Wang2025 engineered
+CQAMX-29,,Artificial,Lab-scale,Planktonic cells,MBR,57981.0,,S1,,10.1016/j.cej.2025.171958,,50522.0,20121.0,39.826214322473376,Wang2025 engineered
+CQAMX-30,,Artificial,Lab-scale,Planktonic cells,MBR,53851.0,,S1,,10.1016/j.cej.2025.171958,,46637.0,16034.0,34.38042755751871,Wang2025 engineered
+CQAMX-31,,Artificial,Lab-scale,Planktonic cells,MBR,57570.0,,S1,,10.1016/j.cej.2025.171958,,51825.0,11634.0,22.44862518089725,Wang2025 engineered
+CQAMX-32,,Artificial,Lab-scale,Planktonic cells,MBR,55655.0,,S1,,10.1016/j.cej.2025.171958,,49915.0,26738.0,53.56706400881499,Wang2025 engineered
+CQAMX-33,,Artificial,Lab-scale,Planktonic cells,MBR,56189.0,,S1,,10.1016/j.cej.2025.171958,,50459.0,18035.0,35.74188945480489,Wang2025 engineered
+CQAMX-34,,Artificial,Lab-scale,Granular sludge,EGSB,69159.0,,S1,,10.1016/j.cej.2025.171958,,50838.0,22721.0,44.6929462213305,Wang2025 engineered
+CQAMX-35,,Artificial,Lab-scale,Granular sludge,EGSB,67803.0,,S1,,10.1016/j.cej.2025.171958,,51893.0,23969.0,46.18927408320968,Wang2025 engineered
+CQAMX-36,,Artificial,Lab-scale,Granular sludge,EGSB,63326.0,,S1,,10.1016/j.cej.2025.171958,,46929.0,19938.0,42.4854567538196,Wang2025 engineered
+CQAMX-37,,Artificial,Lab-scale,Granular sludge,EGSB,59234.0,,S1,,10.1016/j.cej.2025.171958,,50567.0,1090.0,2.155555995016513,Wang2025 engineered
+CQAMX-38,,Artificial,Lab-scale,Granular sludge,EGSB,66033.0,,S1,,10.1016/j.cej.2025.171958,,51758.0,18143.0,35.05351829668844,Wang2025 engineered
+CQAMX-39,,Artificial,Lab-scale,Granular sludge,EGSB,55755.0,,S1,,10.1016/j.cej.2025.171958,,48247.0,2617.0,5.424171451074678,Wang2025 engineered
+CQAMX-40,,Artificial,Lab-scale,Granular sludge,EGSB,67215.0,,S1,,10.1016/j.cej.2025.171958,,55392.0,13219.0,23.86445696129405,Wang2025 engineered
+CQAMX-41,,Artificial,Lab-scale,Granular sludge,EGSB,58834.0,,S1,,10.1016/j.cej.2025.171958,,46112.0,17914.0,38.84888965995836,Wang2025 engineered
+CQAMX-42,,Artificial,Lab-scale,Granular sludge,EGSB,71071.0,,S1,,10.1016/j.cej.2025.171958,,56056.0,11459.0,20.442057942057943,Wang2025 engineered
+CQAMX-43,,Artificial,Lab-scale,Granular sludge,EGSB,61129.0,,S1,,10.1016/j.cej.2025.171958,,48484.0,2258.0,4.6572065011137695,Wang2025 engineered
+CQAMX-44,,Artificial,Lab-scale,Granular sludge,EGSB,50411.0,,S1,,10.1016/j.cej.2025.171958,,45412.0,1833.0,4.036378049854664,Wang2025 engineered
+CQAMX-45,,Artificial,Lab-scale,Granular sludge,EGSB,60159.0,,S1,,10.1016/j.cej.2025.171958,,42468.0,2355.0,5.545351794292173,Wang2025 engineered
+CQAMX-46,,Artificial,Lab-scale,Granular sludge,SBR,50355.0,,S1,,10.1016/j.cej.2025.171958,,34788.0,3329.0,9.569391744279637,Wang2025 engineered
+CQAMX-47,,Artificial,Lab-scale,Granular sludge,SBR,57710.0,,S1,,10.1016/j.cej.2025.171958,,44214.0,2199.0,4.973537793459085,Wang2025 engineered
+CQAMX-48,,Artificial,Lab-scale,Granular sludge,SBR,47590.0,,S1,,10.1016/j.cej.2025.171958,,43293.0,1813.0,4.187743977086365,Wang2025 engineered
+CQAMX-49,,Artificial,Lab-scale,Granular sludge,SBR,60762.0,,S1,,10.1016/j.cej.2025.171958,,49001.0,1942.0,3.963184424807657,Wang2025 engineered
+CQAMX-50,,Artificial,Lab-scale,Granular sludge,EGSB,253057.0,,S1,,10.1016/j.cej.2025.171958,,162933.0,51742.0,31.756611613362548,Wang2025 engineered
+CQAMX-51,,Artificial,Lab-scale,Granular sludge,EGSB,44443.0,,S1,,10.1016/j.cej.2025.171958,,39802.0,3720.0,9.346264006833827,Wang2025 engineered
+CQAMX-52,,Artificial,Lab-scale,Granular sludge,EGSB,70410.0,,S1,,10.1016/j.cej.2025.171958,,53024.0,5910.0,11.1458961979481,Wang2025 engineered
+CQAMX-53,,Artificial,Lab-scale,Granular sludge,EGSB,75009.0,,S1,,10.1016/j.cej.2025.171958,,61171.0,5952.0,9.73010086478887,Wang2025 engineered
+CQAMX-54,,Artificial,Lab-scale,Granular sludge,EGSB,75297.0,,S1,,10.1016/j.cej.2025.171958,,62906.0,3039.0,4.831017708962579,Wang2025 engineered
+CQAMX-55,,Artificial,Lab-scale,Granular sludge,EGSB,84110.0,,S1,,10.1016/j.cej.2025.171958,,64865.0,4629.0,7.136360132583057,Wang2025 engineered
+CQAMX-56,,Artificial,Lab-scale,Granular sludge,EGSB,84798.0,,S1,,10.1016/j.cej.2025.171958,,64077.0,6765.0,10.557610375017555,Wang2025 engineered
+CQAMX-57,,Artificial,Lab-scale,Granular sludge,EGSB,84279.0,,S1,,10.1016/j.cej.2025.171958,,63055.0,2277.0,3.611133137736896,Wang2025 engineered
+CQAMX-58,,Artificial,Lab-scale,Granular sludge,EGSB,79043.0,,S1,,10.1016/j.cej.2025.171958,,66736.0,7607.0,11.398645408774874,Wang2025 engineered
+CQAMX-59,,Artificial,Lab-scale,Granular sludge,EGSB,71455.0,,S1,,10.1016/j.cej.2025.171958,,56411.0,11373.0,20.160961514598217,Wang2025 engineered
+CQAMX-60,,Artificial,Lab-scale,Granular sludge,EGSB,87025.0,,S1,,10.1016/j.cej.2025.171958,,78293.0,11709.0,14.955359993869184,Wang2025 engineered
+CQAMX-61,,Artificial,Lab-scale,Granular sludge,EGSB,81456.0,,S1,,10.1016/j.cej.2025.171958,,72439.0,9919.0,13.692900233299742,Wang2025 engineered
+CQAMX-62,,Artificial,Lab-scale,Granular sludge,EGSB,73575.0,,S1,,10.1016/j.cej.2025.171958,,65297.0,11112.0,17.017627149792485,Wang2025 engineered
+CQAMX-63,,Artificial,Lab-scale,Granular sludge,EGSB,88805.0,,S1,,10.1016/j.cej.2025.171958,,80920.0,8814.0,10.892239248640632,Wang2025 engineered
+CQAMX-64,,Artificial,Lab-scale,Granular sludge,EGSB,92537.0,,S1,,10.1016/j.cej.2025.171958,,82895.0,11271.0,13.596718740575426,Wang2025 engineered
+CQAMX-65,,Artificial,Lab-scale,Granular sludge,EGSB,98439.0,,S1,,10.1016/j.cej.2025.171958,,82854.0,16541.0,19.9640331184976,Wang2025 engineered
+CQAMX-66,,Artificial,Lab-scale,Planktonic cells,MBR,52973.0,,S1,,10.1016/j.cej.2025.171958,,40516.0,14858.0,36.671932076216805,Wang2025 engineered
+CQAMX-67,,Artificial,Lab-scale,Planktonic cells,MBR,55260.0,,S1,,10.1016/j.cej.2025.171958,,47831.0,20232.0,42.29892747381405,Wang2025 engineered
+CQAMX-68,,Artificial,Lab-scale,Planktonic cells,MBR,55823.0,,S1,,10.1016/j.cej.2025.171958,,45840.0,25007.0,54.552792321116925,Wang2025 engineered
+CQAMX-69,,Artificial,Lab-scale,Planktonic cells,MBR,52557.0,,S1,,10.1016/j.cej.2025.171958,,48177.0,10742.0,22.296946675799656,Wang2025 engineered
+CQAMX-70,,Artificial,Lab-scale,Biofilm,MBR,52700.0,,S1,,10.1016/j.cej.2025.171958,,48203.0,14131.0,29.315602763313485,Wang2025 engineered
+CQAMX-71,,Artificial,Lab-scale,Planktonic cells,MBR,50572.0,,S1,,10.1016/j.cej.2025.171958,,43841.0,861.0,1.963915056682101,Wang2025 engineered
+CQAMX-72,,Artificial,Lab-scale,Planktonic cells,MBR,52229.0,,S1,,10.1016/j.cej.2025.171958,,45432.0,4835.0,10.642278570170804,Wang2025 engineered
+CQAMX-73,,Artificial,Lab-scale,Planktonic cells,MBR,57764.0,,S1,,10.1016/j.cej.2025.171958,,49901.0,17968.0,36.007294442997136,Wang2025 engineered
+CQAMX-74,,Artificial,Lab-scale,Planktonic cells,MBR,53652.0,,S1,,10.1016/j.cej.2025.171958,,49320.0,5741.0,11.64030819140308,Wang2025 engineered
+CQAMX-75,,Artificial,Lab-scale,Biofilm,MBR,49899.0,,S1,,10.1016/j.cej.2025.171958,,46975.0,23247.0,49.48802554550293,Wang2025 engineered
+CQAMX-76,,Artificial,Lab-scale,Granular sludge,SBR,58703.0,,S1,,10.1016/j.cej.2025.171958,,48080.0,32170.0,66.90931780366057,Wang2025 engineered
+CQAMX-77,,Artificial,Lab-scale,Granular sludge,SBR,62006.0,,S1,,10.1016/j.cej.2025.171958,,51194.0,22498.0,43.94655623705903,Wang2025 engineered
+CQAMX-78,,Artificial,Lab-scale,Granular sludge,SBR,57241.0,,S1,,10.1016/j.cej.2025.171958,,46930.0,8536.0,18.18879181760068,Wang2025 engineered
+CQAMX-79,,Artificial,Lab-scale,Granular sludge,SBR,50448.0,,S1,,10.1016/j.cej.2025.171958,,42866.0,22061.0,51.46503056035086,Wang2025 engineered
+CQAMX-80,,Artificial,Lab-scale,Granular sludge,SBR,57194.0,,S1,,10.1016/j.cej.2025.171958,,48236.0,19097.0,39.59076208640849,Wang2025 engineered
+CQAMX-81,,Artificial,Lab-scale,Granular sludge,SBR,59970.0,,S1,,10.1016/j.cej.2025.171958,,49522.0,16484.0,33.286216227131376,Wang2025 engineered
+CQAMX-82,,Artificial,Lab-scale,Granular sludge,SBR,53802.0,,S1,,10.1016/j.cej.2025.171958,,44794.0,16321.0,36.43568335044872,Wang2025 engineered
+CQAMX-83,,Artificial,Lab-scale,Granular sludge,SBR,59413.0,,S1,,10.1016/j.cej.2025.171958,,49887.0,25303.0,50.720628620682746,Wang2025 engineered
+CQAMX-84,,Artificial,Lab-scale,Granular sludge,SBR,57159.0,,S1,,10.1016/j.cej.2025.171958,,47111.0,22307.0,47.34987582517884,Wang2025 engineered
+CQAMX-85,,Artificial,Lab-scale,Granular sludge,SBR,56320.0,,S1,,10.1016/j.cej.2025.171958,,44950.0,21091.0,46.9210233592881,Wang2025 engineered
+CQAMX-86,,Artificial,Lab-scale,Granular sludge,SBR,57563.0,,S1,,10.1016/j.cej.2025.171958,,47087.0,16717.0,35.50236795718563,Wang2025 engineered
+CQAMX-87,,Artificial,Lab-scale,Granular sludge,SBR,47770.0,,S1,,10.1016/j.cej.2025.171958,,39716.0,25724.0,64.76986604894753,Wang2025 engineered
+CQAMX-88,,Artificial,Lab-scale,Granular sludge,SBR,58074.0,,S1,,10.1016/j.cej.2025.171958,,48474.0,22852.0,47.1427982010975,Wang2025 engineered
+CQAMX-89,,Artificial,Lab-scale,Granular sludge,SBR,57919.0,,S1,,10.1016/j.cej.2025.171958,,52715.0,19668.0,37.3100635492744,Wang2025 engineered
+CQAMX-90,,Artificial,Lab-scale,Granular sludge,SBR,53558.0,,S1,,10.1016/j.cej.2025.171958,,49739.0,22893.0,46.02625706186292,Wang2025 engineered
+CQAMX-91,,Artificial,Lab-scale,Granular sludge,SBR,59194.0,,S1,,10.1016/j.cej.2025.171958,,52698.0,8590.0,16.30042885878022,Wang2025 engineered
+CQAMX-92,,Artificial,Lab-scale,Granular sludge,SBR,56240.0,,S1,,10.1016/j.cej.2025.171958,,50307.0,15895.0,31.596000556582585,Wang2025 engineered
+CQAMX-93,,Artificial,Lab-scale,Granular sludge,SBR,59139.0,,S1,,10.1016/j.cej.2025.171958,,53262.0,21923.0,41.160677406030565,Wang2025 engineered
+CQAMX-94,,Artificial,Lab-scale,Granular sludge,SBR,63038.0,,S1,,10.1016/j.cej.2025.171958,,58292.0,19110.0,32.78322925958965,Wang2025 engineered
+SRR10394538,SRR10394538,Artificial,Lab-scale,Flocculent sludge,,21249.0,10.1016/j.ibiod.2020.105086,S2,0.0,10.1016/j.ibiod.2020.105086,,12984.0,3577.0,27.54929143561306,Wang2025 engineered
+SRR11248321,SRR11248321,Artificial,Lab-scale,Granular sludge,,51395.0,10.1016/j.ecoenv.2022.113343,S2,0.0,10.1016/j.ecoenv.2022.113343,,32111.0,1998.0,6.222166858708854,Wang2025 engineered
+SRR11774534,SRR11774534,Artificial,Lab-scale,Biofilm,,33223.0,10.1016/j.scitotenv.2020.137984,S2,0.0,10.1016/j.scitotenv.2020.137984,,20190.0,563.0,2.7885091629519563,Wang2025 engineered
+SRR11914102,SRR11914102,Artificial,Pilot or full scale,Biofilm,,65179.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,53292.0,1347.0,2.5275838775050663,Wang2025 engineered
+SRR11914103,SRR11914103,Artificial,Pilot or full scale,Biofilm,,74557.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,63745.0,1013.0,1.5891442466075771,Wang2025 engineered
+SRR11914104,SRR11914104,Artificial,Pilot or full scale,Biofilm,,71710.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,61193.0,1051.0,1.717516709427549,Wang2025 engineered
+SRR11914105,SRR11914105,Artificial,Pilot or full scale,Biofilm,,65630.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,55837.0,852.0,1.5258699428694236,Wang2025 engineered
+SRR11914106,SRR11914106,Artificial,Pilot or full scale,Biofilm,,68786.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,59925.0,772.0,1.2882770129328327,Wang2025 engineered
+SRR11914107,SRR11914107,Artificial,Pilot or full scale,Biofilm,,65032.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,57271.0,1587.0,2.7710359518779137,Wang2025 engineered
+SRR11914108,SRR11914108,Artificial,Pilot or full scale,Biofilm,,72118.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,60762.0,705.0,1.1602646390836375,Wang2025 engineered
+SRR11914109,SRR11914109,Artificial,Pilot or full scale,Biofilm,,69639.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,59529.0,1341.0,2.252683565993045,Wang2025 engineered
+SRR11914110,SRR11914110,Artificial,Pilot or full scale,Biofilm,,72677.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,62782.0,2285.0,3.639578223057564,Wang2025 engineered
+SRR11914111,SRR11914111,Artificial,Pilot or full scale,Biofilm,,69100.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,57421.0,666.0,1.1598544086658191,Wang2025 engineered
+SRR11914113,SRR11914113,Artificial,Pilot or full scale,Biofilm,,72200.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,60728.0,3671.0,6.044987485179818,Wang2025 engineered
+SRR11914114,SRR11914114,Artificial,Pilot or full scale,Biofilm,,75501.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,67047.0,1035.0,1.543693230122153,Wang2025 engineered
+SRR11914115,SRR11914115,Artificial,Pilot or full scale,Biofilm,,71246.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,61592.0,658.0,1.0683205611118327,Wang2025 engineered
+SRR11914117,SRR11914117,Artificial,Pilot or full scale,Biofilm,,74698.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,65559.0,1629.0,2.484784697753169,Wang2025 engineered
+SRR11914118,SRR11914118,Artificial,Pilot or full scale,Biofilm,,71513.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,64050.0,2777.0,4.3356752537080405,Wang2025 engineered
+SRR11914119,SRR11914119,Artificial,Pilot or full scale,Biofilm,,67995.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,61947.0,1273.0,2.054982485027524,Wang2025 engineered
+SRR11914120,SRR11914120,Artificial,Pilot or full scale,Biofilm,,66683.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,60334.0,2885.0,4.781715119169954,Wang2025 engineered
+SRR11914121,SRR11914121,Artificial,Pilot or full scale,Biofilm,,64185.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,58166.0,1829.0,3.1444486469758965,Wang2025 engineered
+SRR11914122,SRR11914122,Artificial,Pilot or full scale,Biofilm,,58058.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,50822.0,1231.0,2.422179371138484,Wang2025 engineered
+SRR11914124,SRR11914124,Artificial,Pilot or full scale,Biofilm,,62379.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,53571.0,2225.0,4.153366560265815,Wang2025 engineered
+SRR11914125,SRR11914125,Artificial,Pilot or full scale,Biofilm,,68066.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,58800.0,912.0,1.5510204081632653,Wang2025 engineered
+SRR11914126,SRR11914126,Artificial,Pilot or full scale,Biofilm,,64372.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,54394.0,689.0,1.2666838254219217,Wang2025 engineered
+SRR11914130,SRR11914130,Artificial,Pilot or full scale,Biofilm,,72504.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,61273.0,2018.0,3.2934571507841954,Wang2025 engineered
+SRR11914131,SRR11914131,Artificial,Pilot or full scale,Biofilm,,71254.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,61134.0,4745.0,7.761638368174829,Wang2025 engineered
+SRR11914132,SRR11914132,Artificial,Pilot or full scale,Biofilm,,67814.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,58980.0,4788.0,8.118006103763987,Wang2025 engineered
+SRR11914133,SRR11914133,Artificial,Pilot or full scale,Biofilm,,65062.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,53708.0,3786.0,7.049229165115067,Wang2025 engineered
+SRR11914135,SRR11914135,Artificial,Pilot or full scale,Biofilm,,66898.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,58376.0,1714.0,2.936138138961217,Wang2025 engineered
+SRR11914136,SRR11914136,Artificial,Pilot or full scale,Biofilm,,68412.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,62180.0,658.0,1.058218076551946,Wang2025 engineered
+SRR11914137,SRR11914137,Artificial,Pilot or full scale,Biofilm,,64936.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,57226.0,1970.0,3.4424911753398804,Wang2025 engineered
+SRR11914138,SRR11914138,Artificial,Pilot or full scale,Biofilm,,62787.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,54605.0,1572.0,2.8788572475048078,Wang2025 engineered
+SRR11914139,SRR11914139,Artificial,Pilot or full scale,Biofilm,,62552.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,55553.0,1258.0,2.264504167191691,Wang2025 engineered
+SRR11914140,SRR11914140,Artificial,Pilot or full scale,Biofilm,,74759.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,65766.0,1814.0,2.7582641486482378,Wang2025 engineered
+SRR11914142,SRR11914142,Artificial,Pilot or full scale,Biofilm,,67213.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,58626.0,1727.0,2.9457919694333574,Wang2025 engineered
+SRR11914143,SRR11914143,Artificial,Pilot or full scale,Biofilm,,63967.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,54850.0,1165.0,2.123974475843209,Wang2025 engineered
+SRR11914144,SRR11914144,Artificial,Pilot or full scale,Biofilm,,70004.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,60756.0,1551.0,2.5528342879715584,Wang2025 engineered
+SRR11914146,SRR11914146,Artificial,Pilot or full scale,Biofilm,,61628.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,54139.0,1242.0,2.2940948299746946,Wang2025 engineered
+SRR11914148,SRR11914148,Artificial,Pilot or full scale,Biofilm,,64913.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,56298.0,1192.0,2.117304344736936,Wang2025 engineered
+SRR11914149,SRR11914149,Artificial,Pilot or full scale,Biofilm,,74649.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,65094.0,1245.0,1.912618674532215,Wang2025 engineered
+SRR11914150,SRR11914150,Artificial,Pilot or full scale,Biofilm,,63760.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,56309.0,1091.0,1.9375233088849029,Wang2025 engineered
+SRR11914151,SRR11914151,Artificial,Pilot or full scale,Biofilm,,61695.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,54027.0,1184.0,2.191496844170507,Wang2025 engineered
+SRR11914153,SRR11914153,Artificial,Pilot or full scale,Biofilm,,65211.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,56303.0,1294.0,2.2982789549402343,Wang2025 engineered
+SRR11914154,SRR11914154,Artificial,Pilot or full scale,Biofilm,,63568.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,55527.0,950.0,1.7108793920074918,Wang2025 engineered
+SRR11914155,SRR11914155,Artificial,Pilot or full scale,Biofilm,,68947.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,56957.0,649.0,1.1394560809031375,Wang2025 engineered
+SRR11914164,SRR11914164,Artificial,Pilot or full scale,Biofilm,,63116.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,54430.0,1044.0,1.918059893441117,Wang2025 engineered
+SRR11914165,SRR11914165,Artificial,Pilot or full scale,Biofilm,,62845.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,55108.0,787.0,1.42810481236844,Wang2025 engineered
+SRR11914166,SRR11914166,Artificial,Pilot or full scale,Biofilm,,60638.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,51662.0,783.0,1.5156207657465837,Wang2025 engineered
+SRR11914199,SRR11914199,Artificial,Pilot or full scale,Biofilm,,69399.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,61321.0,3350.0,5.463055070856639,Wang2025 engineered
+SRR11914200,SRR11914200,Artificial,Pilot or full scale,Biofilm,,62468.0,10.1016/j.watres.2021.117225,S2,0.0,10.1016/j.watres.2021.117225,,55723.0,1554.0,2.7887945731565065,Wang2025 engineered
+SRR12152207,SRR12152207,Artificial,Lab-scale,Biofilm,,87946.0,10.1007/s00449-021-02564-0,S2,0.0,10.1007/s00449-021-02564-0,,60745.0,5324.0,8.76450736686147,Wang2025 engineered
+SRR12539029,SRR12539029,Artificial,Lab-scale,Granular sludge,,33360.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,22096.0,8677.0,39.2695510499638,Wang2025 engineered
+SRR12539030,SRR12539030,Artificial,Lab-scale,Granular sludge,,37079.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,20587.0,1620.0,7.8690435711857,Wang2025 engineered
+SRR12539033,SRR12539033,Artificial,Lab-scale,Granular sludge,,33012.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,22063.0,5629.0,25.51330281466709,Wang2025 engineered
+SRR12539034,SRR12539034,Artificial,Lab-scale,Granular sludge,,32117.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,19521.0,7279.0,37.288048767993445,Wang2025 engineered
+SRR12539035,SRR12539035,Artificial,Lab-scale,Granular sludge,,55136.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,38836.0,19014.0,48.959728087341645,Wang2025 engineered
+SRR12539036,SRR12539036,Artificial,Lab-scale,Granular sludge,,51879.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,34960.0,16195.0,46.32437070938215,Wang2025 engineered
+SRR12539039,SRR12539039,Artificial,Lab-scale,Granular sludge,,54027.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,37903.0,12064.0,31.828615149196636,Wang2025 engineered
+SRR12539040,SRR12539040,Artificial,Lab-scale,Granular sludge,,39730.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,28174.0,9460.0,33.57705686093561,Wang2025 engineered
+SRR12539041,SRR12539041,Artificial,Lab-scale,Granular sludge,,45050.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,31817.0,11486.0,36.10019800735456,Wang2025 engineered
+SRR12539045,SRR12539045,Artificial,Lab-scale,Granular sludge,,27884.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,17663.0,5564.0,31.50087754062164,Wang2025 engineered
+SRR12539046,SRR12539046,Artificial,Lab-scale,Granular sludge,,42600.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,30652.0,14454.0,47.15516116403497,Wang2025 engineered
+SRR12539047,SRR12539047,Artificial,Lab-scale,Granular sludge,,40559.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,27209.0,10069.0,37.006137675034,Wang2025 engineered
+SRR12539048,SRR12539048,Artificial,Lab-scale,Granular sludge,,49618.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,31663.0,9998.0,31.5762877806904,Wang2025 engineered
+SRR12539052,SRR12539052,Artificial,Lab-scale,Granular sludge,,45553.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,32232.0,13894.0,43.10622983370563,Wang2025 engineered
+SRR12539053,SRR12539053,Artificial,Lab-scale,Granular sludge,,50444.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,35270.0,12177.0,34.52509214629997,Wang2025 engineered
+SRR12539054,SRR12539054,Artificial,Lab-scale,Granular sludge,,39890.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,28410.0,13398.0,47.15945089757128,Wang2025 engineered
+SRR12539060,SRR12539060,Artificial,Lab-scale,Granular sludge,,35474.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,24012.0,703.0,2.927702815259037,Wang2025 engineered
+SRR12539063,SRR12539063,Artificial,Lab-scale,Granular sludge,,33361.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,18411.0,3660.0,19.879419912009126,Wang2025 engineered
+SRR12539065,SRR12539065,Artificial,Lab-scale,Granular sludge,,35710.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,23788.0,8531.0,35.86261980830671,Wang2025 engineered
+SRR12539066,SRR12539066,Artificial,Lab-scale,Granular sludge,,30468.0,10.1016/j.watres.2020.116540,S2,0.0,10.1016/j.watres.2020.116540,,20183.0,7582.0,37.56626864192637,Wang2025 engineered
+SRR12730215,SRR12730215,Artificial,Lab-scale,Flocculent sludge,,90335.0,10.1016/j.biortech.2020.124405,S2,0.0,10.1016/j.biortech.2020.124405,,61514.0,1802.0,2.9294144422407906,Wang2025 engineered
+SRR12730218,SRR12730218,Artificial,Lab-scale,Flocculent sludge,,35986.0,10.1016/j.biortech.2020.124405,S2,0.0,10.1016/j.biortech.2020.124405,,14435.0,2371.0,16.425355039833736,Wang2025 engineered
+SRR12906869,SRR12906869,Artificial,Lab-scale,Granular sludge,,56240.0,10.1016/j.watres.2021.116874,S2,0.0,10.1016/j.watres.2021.116874,,38584.0,2613.0,6.772237196765499,Wang2025 engineered
+SRR12906870,SRR12906870,Artificial,Lab-scale,Granular sludge,,49378.0,10.1016/j.watres.2021.116875,S2,0.0,10.1016/j.watres.2021.116875,,28641.0,1085.0,3.788275549038093,Wang2025 engineered
+SRR12906871,SRR12906871,Artificial,Lab-scale,Granular sludge,,50261.0,10.1016/j.watres.2021.116876,S2,0.0,10.1016/j.watres.2021.116876,,35139.0,11148.0,31.72543327926236,Wang2025 engineered
+SRR12906872,SRR12906872,Artificial,Lab-scale,Granular sludge,,54763.0,10.1016/j.watres.2021.116877,S2,0.0,10.1016/j.watres.2021.116877,,38784.0,14255.0,36.754847359735976,Wang2025 engineered
+SRR12906873,SRR12906873,Artificial,Lab-scale,Granular sludge,,55135.0,10.1016/j.watres.2021.116878,S2,0.0,10.1016/j.watres.2021.116878,,42803.0,16257.0,37.98098264140364,Wang2025 engineered
+SRR14306859,SRR14306859,Artificial,Lab-scale,Granular sludge,,45249.0,10.1016/j.scitotenv.2021.148681,S2,0.0,10.1016/j.scitotenv.2021.148681,,29719.0,12113.0,40.75843736330294,Wang2025 engineered
+SRR14306860,SRR14306860,Artificial,Lab-scale,Granular sludge,,66255.0,10.1016/j.scitotenv.2021.148681,S2,0.0,10.1016/j.scitotenv.2021.148681,,43439.0,20861.0,48.02366536982896,Wang2025 engineered
+SRR14306861,SRR14306861,Artificial,Lab-scale,Granular sludge,,57511.0,10.1016/j.scitotenv.2021.148681,S2,0.0,10.1016/j.scitotenv.2021.148681,,38208.0,15442.0,40.415619765494135,Wang2025 engineered
+SRR14306862,SRR14306862,Artificial,Lab-scale,Granular sludge,,61268.0,10.1016/j.scitotenv.2021.148681,S2,0.0,10.1016/j.scitotenv.2021.148681,,41513.0,13577.0,32.70541758003517,Wang2025 engineered
+SRR14597168,SRR14597168,Artificial,Lab-scale,Flocculent sludge,,211204.0,10.1016/j.jece.2021.107028,S2,0.0,10.1016/j.jece.2021.107028,,144723.0,44502.0,30.74977716050662,Wang2025 engineered
+SRR14597169,SRR14597169,Artificial,Lab-scale,Flocculent sludge,,520322.0,10.1016/j.jece.2021.107028,S2,0.0,10.1016/j.jece.2021.107028,,348253.0,100889.0,28.97003040892684,Wang2025 engineered
+SRR14597170,SRR14597170,Artificial,Lab-scale,Flocculent sludge,,277739.0,10.1016/j.jece.2021.107028,S2,0.0,10.1016/j.jece.2021.107028,,198181.0,12713.0,6.414842997058245,Wang2025 engineered
+SRR14923912,SRR14923912,Artificial,Lab-scale,Biofilm,,40501.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,29610.0,6065.0,20.482944951030056,Wang2025 engineered
+SRR14923913,SRR14923913,Artificial,Lab-scale,Biofilm,,40884.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,27316.0,1264.0,4.627324644896764,Wang2025 engineered
+SRR14923914,SRR14923914,Artificial,Lab-scale,Biofilm,,40871.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,27387.0,1618.0,5.907912513236207,Wang2025 engineered
+SRR14923915,SRR14923915,Artificial,Lab-scale,Biofilm,,40499.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,28735.0,489.0,1.7017574386636507,Wang2025 engineered
+SRR14923916,SRR14923916,Artificial,Lab-scale,Flocculent sludge,,40538.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,28966.0,8958.0,30.925913139542917,Wang2025 engineered
+SRR14923917,SRR14923917,Artificial,Lab-scale,Flocculent sludge,,40904.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,27607.0,4441.0,16.086499800775165,Wang2025 engineered
+SRR14923918,SRR14923918,Artificial,Lab-scale,Flocculent sludge,,40578.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,27680.0,4804.0,17.35549132947977,Wang2025 engineered
+SRR14923919,SRR14923919,Artificial,Lab-scale,Flocculent sludge,,40825.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,28329.0,5868.0,20.713756221539764,Wang2025 engineered
+SRR14923920,SRR14923920,Artificial,Lab-scale,Biofilm,,40069.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,26394.0,6912.0,26.18776994771539,Wang2025 engineered
+SRR14923921,SRR14923921,Artificial,Lab-scale,Flocculent sludge,,41101.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,29328.0,2196.0,7.48772504091653,Wang2025 engineered
+SRR14923922,SRR14923922,Artificial,Lab-scale,Flocculent sludge,,41314.0,10.1016/j.jclepro.2021.128999,S2,0.0,10.1016/j.jclepro.2021.128999,,29411.0,2255.0,7.667199347183026,Wang2025 engineered
+SRR15327684,SRR15327684,Artificial,Lab-scale,Granular sludge,,60462.0,10.1016/j.biortech.2022.128025,S2,0.0,10.1016/j.biortech.2022.128025,,41533.0,5373.0,12.936700936604629,Wang2025 engineered
+SRR15526041,SRR15526041,Artificial,Lab-scale,Granular sludge,,55208.0,10.1016/j.biortech.2023.128645,S2,0.0,10.1016/j.biortech.2023.128645,,38511.0,7043.0,18.28828127028641,Wang2025 engineered
+SRR15526042,SRR15526042,Artificial,Lab-scale,Granular sludge,,72146.0,10.1016/j.biortech.2023.128645,S2,0.0,10.1016/j.biortech.2023.128645,,47319.0,13308.0,28.12400938312306,Wang2025 engineered
+SRR15526048,SRR15526048,Artificial,Lab-scale,Granular sludge,,72669.0,10.1016/j.biortech.2023.128645,S2,0.0,10.1016/j.biortech.2023.128645,,49679.0,16276.0,32.76233418547072,Wang2025 engineered
+SRR15526049,SRR15526049,Artificial,Lab-scale,Granular sludge,,88473.0,10.1016/j.biortech.2023.128645,S2,0.0,10.1016/j.biortech.2023.128645,,55531.0,1305.0,2.350038717112964,Wang2025 engineered
+SRR15675260,SRR15675260,Artificial,Pilot or full scale,Planktonic cells,,62086.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,41482.0,824.0,1.986403741381804,Wang2025 engineered
+SRR15675263,SRR15675263,Artificial,Pilot or full scale,Biofilm,,44296.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,28832.0,688.0,2.386237513873474,Wang2025 engineered
+SRR15675284,SRR15675284,Artificial,Pilot or full scale,Planktonic cells,,35141.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,25279.0,1479.0,5.850706119704102,Wang2025 engineered
+SRR15675291,SRR15675291,Artificial,Pilot or full scale,Planktonic cells,,41266.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,29332.0,721.0,2.458066275739806,Wang2025 engineered
+SRR15675308,SRR15675308,Artificial,Pilot or full scale,Planktonic cells,,50454.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,16459.0,809.0,4.915243939485996,Wang2025 engineered
+SRR15675372,SRR15675372,Artificial,Pilot or full scale,Planktonic cells,,48526.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,26834.0,1027.0,3.8272341059849446,Wang2025 engineered
+SRR15675384,SRR15675384,Artificial,Pilot or full scale,Planktonic cells,,75226.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,18592.0,435.0,2.3397160068846814,Wang2025 engineered
+SRR15675432,SRR15675432,Artificial,Pilot or full scale,Planktonic cells,,62305.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,20341.0,221.0,1.0864755911705422,Wang2025 engineered
+SRR15675435,SRR15675435,Artificial,Pilot or full scale,Biofilm,,95338.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,32073.0,484.0,1.509057462663299,Wang2025 engineered
+SRR15675445,SRR15675445,Artificial,Pilot or full scale,Biofilm,,56592.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,12894.0,1031.0,7.9959671164882895,Wang2025 engineered
+SRR15675453,SRR15675453,Artificial,Pilot or full scale,Biofilm,,50025.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,16067.0,539.0,3.354702184601979,Wang2025 engineered
+SRR15675586,SRR15675586,Artificial,Pilot or full scale,Planktonic cells,,45543.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,23235.0,349.0,1.5020443296750592,Wang2025 engineered
+SRR15675643,SRR15675643,Artificial,Pilot or full scale,Planktonic cells,,54943.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,25700.0,290.0,1.1284046692607004,Wang2025 engineered
+SRR15675652,SRR15675652,Artificial,Pilot or full scale,Planktonic cells,,64156.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,43374.0,3240.0,7.469912851016738,Wang2025 engineered
+SRR15675717,SRR15675717,Artificial,Pilot or full scale,Biofilm,,28875.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,20164.0,284.0,1.408450704225352,Wang2025 engineered
+SRR15675728,SRR15675728,Artificial,Pilot or full scale,Biofilm,,42334.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,25382.0,1220.0,4.80655582696399,Wang2025 engineered
+SRR15675733,SRR15675733,Artificial,Pilot or full scale,Biofilm,,39957.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,20918.0,793.0,3.790993402810976,Wang2025 engineered
+SRR15675740,SRR15675740,Artificial,Pilot or full scale,Planktonic cells,,64733.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,44930.0,507.0,1.1284219897618517,Wang2025 engineered
+SRR15675748,SRR15675748,Artificial,Pilot or full scale,Biofilm,,39774.0,10.1021/acs.est.2c08116,S2,0.0,10.1021/acs.est.2c08116,,25094.0,412.0,1.6418267314895991,Wang2025 engineered
+SRR16883242,SRR16883242,Artificial,Lab-scale,Planktonic cells,,90758.0,10.1016/j.watres.2022.119377,S2,0.0,10.1016/j.watres.2022.119377,,73018.0,37164.0,50.897039086252704,Wang2025 engineered
+SRR16883243,SRR16883243,Artificial,Lab-scale,Planktonic cells,,79366.0,10.1016/j.watres.2022.119377,S2,0.0,10.1016/j.watres.2022.119377,,53123.0,24652.0,46.40551173691245,Wang2025 engineered
+SRR16883244,SRR16883244,Artificial,Lab-scale,Planktonic cells,,78318.0,10.1016/j.watres.2022.119377,S2,0.0,10.1016/j.watres.2022.119377,,63514.0,25559.0,40.24152155430299,Wang2025 engineered
+SRR17463291,SRR17463291,Artificial,Lab-scale,Granular sludge,,283988.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,245726.0,19878.0,8.089498058813476,Wang2025 engineered
+SRR17463292,SRR17463292,Artificial,Lab-scale,Granular sludge,,276264.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,242071.0,11712.0,4.838249934936444,Wang2025 engineered
+SRR17463293,SRR17463293,Artificial,Lab-scale,Granular sludge,,223226.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,195538.0,9023.0,4.6144483425216585,Wang2025 engineered
+SRR17463294,SRR17463294,Artificial,Lab-scale,Granular sludge,,217193.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,188481.0,8763.0,4.649274993235393,Wang2025 engineered
+SRR17463295,SRR17463295,Artificial,Lab-scale,Granular sludge,,211828.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,182657.0,15709.0,8.60027264216537,Wang2025 engineered
+SRR17463296,SRR17463296,Artificial,Lab-scale,Granular sludge,,176312.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,153604.0,8295.0,5.400249993489753,Wang2025 engineered
+SRR17463297,SRR17463297,Artificial,Lab-scale,Granular sludge,,209274.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,181659.0,21111.0,11.621224381946394,Wang2025 engineered
+SRR17463298,SRR17463298,Artificial,Lab-scale,Granular sludge,,196020.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,171293.0,18424.0,10.755839409666478,Wang2025 engineered
+SRR17463299,SRR17463299,Artificial,Lab-scale,Granular sludge,,160433.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,141135.0,9782.0,6.930952634002905,Wang2025 engineered
+SRR17463300,SRR17463300,Artificial,Lab-scale,Granular sludge,,193475.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,170003.0,24931.0,14.665035322906066,Wang2025 engineered
+SRR17463301,SRR17463301,Artificial,Lab-scale,Granular sludge,,87043.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,76127.0,8763.0,11.511027624889987,Wang2025 engineered
+SRR17463302,SRR17463302,Artificial,Lab-scale,Granular sludge,,193211.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,169333.0,13493.0,7.968322772288921,Wang2025 engineered
+SRR17463303,SRR17463303,Artificial,Lab-scale,Granular sludge,,282129.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,240078.0,13242.0,5.515707395096594,Wang2025 engineered
+SRR17463304,SRR17463304,Artificial,Lab-scale,Granular sludge,,274990.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,243004.0,13556.0,5.578508995736696,Wang2025 engineered
+SRR17463305,SRR17463305,Artificial,Lab-scale,Granular sludge,,101213.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,88739.0,5075.0,5.719018695274907,Wang2025 engineered
+SRR17463306,SRR17463306,Artificial,Lab-scale,Granular sludge,,151017.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,132742.0,16522.0,12.446701119464826,Wang2025 engineered
+SRR17463307,SRR17463307,Artificial,Lab-scale,Granular sludge,,215967.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,189314.0,26196.0,13.837328459596227,Wang2025 engineered
+SRR17463308,SRR17463308,Artificial,Lab-scale,Granular sludge,,94779.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,81976.0,7491.0,9.138040402068896,Wang2025 engineered
+SRR17463309,SRR17463309,Artificial,Lab-scale,Granular sludge,,77383.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,67505.0,6651.0,9.852603510851049,Wang2025 engineered
+SRR17463310,SRR17463310,Artificial,Lab-scale,Granular sludge,,211742.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,186483.0,18104.0,9.70812352868626,Wang2025 engineered
+SRR17463311,SRR17463311,Artificial,Lab-scale,Granular sludge,,180178.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,159606.0,12686.0,7.948322744758969,Wang2025 engineered
+SRR17463312,SRR17463312,Artificial,Lab-scale,Granular sludge,,157537.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,138896.0,11068.0,7.968552010137081,Wang2025 engineered
+SRR17463313,SRR17463313,Artificial,Lab-scale,Granular sludge,,65105.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,57279.0,4614.0,8.05530822814644,Wang2025 engineered
+SRR17463314,SRR17463314,Artificial,Lab-scale,Granular sludge,,209125.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,182857.0,18788.0,10.27469552710588,Wang2025 engineered
+SRR17463315,SRR17463315,Artificial,Lab-scale,Granular sludge,,297794.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,259542.0,19393.0,7.472008383999507,Wang2025 engineered
+SRR17463316,SRR17463316,Artificial,Lab-scale,Granular sludge,,259872.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,228786.0,23876.0,10.435953248887609,Wang2025 engineered
+SRR17463317,SRR17463317,Artificial,Lab-scale,Granular sludge,,191082.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,166802.0,11663.0,6.99212239661395,Wang2025 engineered
+SRR17463318,SRR17463318,Artificial,Lab-scale,Granular sludge,,249525.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,215590.0,24714.0,11.463425947400156,Wang2025 engineered
+SRR17463319,SRR17463319,Artificial,Lab-scale,Granular sludge,,211183.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,182707.0,11665.0,6.384539180217507,Wang2025 engineered
+SRR17463320,SRR17463320,Artificial,Lab-scale,Granular sludge,,307238.0,10.1016/j.chemosphere.2024.141231,S2,0.0,10.1016/j.chemosphere.2024.141231,,264676.0,11635.0,4.3959406973053845,Wang2025 engineered
+SRR18470434,SRR18470434,Artificial,Lab-scale,Granular sludge,,45987.0,10.1016/j.biortech.2023.129494,S2,0.0,10.1016/j.biortech.2023.129494,,30280.0,4089.0,13.503963011889036,Wang2025 engineered
+SRR18470436,SRR18470436,Artificial,Lab-scale,Granular sludge,,57675.0,10.1016/j.biortech.2023.129494,S2,0.0,10.1016/j.biortech.2023.129494,,37273.0,2743.0,7.3592144447723555,Wang2025 engineered
+SRR18677377,SRR18677377,Artificial,Lab-scale,Biofilm,,46197.0,10.1016/j.watres.2023.119753,S2,0.0,10.1016/j.watres.2023.119753,,35897.0,12567.0,35.0084965317436,Wang2025 engineered
+SRR18677378,SRR18677378,Artificial,Lab-scale,Biofilm,,48299.0,10.1016/j.watres.2023.119753,S2,0.0,10.1016/j.watres.2023.119753,,36708.0,13392.0,36.482510624387054,Wang2025 engineered
+SRR18677379,SRR18677379,Artificial,Lab-scale,Granular sludge,,54129.0,10.1016/j.watres.2023.119753,S2,0.0,10.1016/j.watres.2023.119753,,40897.0,19395.0,47.42401643152309,Wang2025 engineered
+SRR18677380,SRR18677380,Artificial,Lab-scale,Granular sludge,,61229.0,10.1016/j.watres.2023.119753,S2,0.0,10.1016/j.watres.2023.119753,,46739.0,22191.0,47.47855110293331,Wang2025 engineered
+SRR18711184,SRR18711184,Artificial,Lab-scale,Flocculent sludge,,30838.0,10.1016/j.biortech.2022.128025,S2,0.0,10.1016/j.biortech.2022.128025,,22358.0,1527.0,6.829770104660525,Wang2025 engineered
+SRR19328882,SRR19328882,Artificial,Lab-scale,Granular sludge,,58040.0,10.3389/fmicb.2022.918634,S2,0.0,10.3389/fmicb.2022.918634,,35845.0,1757.0,4.901659924675687,Wang2025 engineered
+SRR19582238,SRR19582238,Artificial,Lab-scale,Granular sludge,,182931.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,136049.0,41796.0,30.72128424317709,Wang2025 engineered
+SRR19582239,SRR19582239,Artificial,Lab-scale,Granular sludge,,156629.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,117071.0,33359.0,28.49467417208361,Wang2025 engineered
+SRR19582240,SRR19582240,Artificial,Lab-scale,Granular sludge,,162724.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,122081.0,31125.0,25.495367829555786,Wang2025 engineered
+SRR19582241,SRR19582241,Artificial,Lab-scale,Biofilm,,200656.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,160212.0,30714.0,19.17084862557112,Wang2025 engineered
+SRR19582242,SRR19582242,Artificial,Lab-scale,Biofilm,,184217.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,142436.0,41577.0,29.18995197843242,Wang2025 engineered
+SRR19582243,SRR19582243,Artificial,Lab-scale,Biofilm,,165469.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,128517.0,28660.0,22.300551677988125,Wang2025 engineered
+SRR19582244,SRR19582244,Artificial,Lab-scale,Granular sludge,,183626.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,145755.0,25124.0,17.237144523343968,Wang2025 engineered
+SRR19582245,SRR19582245,Artificial,Lab-scale,Granular sludge,,186567.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,144118.0,31908.0,22.140190677084057,Wang2025 engineered
+SRR19582246,SRR19582246,Artificial,Lab-scale,Biofilm,,168225.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,119937.0,42749.0,35.64287917823524,Wang2025 engineered
+SRR19582247,SRR19582247,Artificial,Lab-scale,Biofilm,,162737.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,118820.0,45146.0,37.995286988722434,Wang2025 engineered
+SRR19582248,SRR19582248,Artificial,Lab-scale,Biofilm,,161422.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,117611.0,39846.0,33.879484061864964,Wang2025 engineered
+SRR19582249,SRR19582249,Artificial,Lab-scale,Granular sludge,,195940.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,149045.0,41374.0,27.75940152302996,Wang2025 engineered
+SRR19582250,SRR19582250,Artificial,Lab-scale,Granular sludge,,193503.0,10.1016/j.jhazmat.2023.130754,S2,0.0,10.1016/j.jhazmat.2023.130754,,147105.0,53070.0,36.07627205057612,Wang2025 engineered
+SRR19697429,SRR19697429,Artificial,Lab-scale,Biofilm,,59311.0,10.1016/j.watres.2022.118889,S2,0.0,10.1016/j.watres.2022.118889,,37770.0,443.0,1.1728885358750332,Wang2025 engineered
+SRR20114949,SRR20114949,Artificial,Lab-scale,Granular sludge,,52229.0,10.1007/s42773-023-00206-0,S2,0.0,10.1007/s42773-023-00206-0,,33910.0,6878.0,20.283102329696256,Wang2025 engineered
+SRR20114950,SRR20114950,Artificial,Lab-scale,Granular sludge,,46259.0,10.1007/s42773-023-00206-0,S2,0.0,10.1007/s42773-023-00206-0,,30469.0,4012.0,13.167481702714234,Wang2025 engineered
+SRR21065322,SRR21065322,Artificial,Lab-scale,Biofilm,,114778.0,10.1016/j.jenvman.2022.116316,S2,0.0,10.1016/j.jenvman.2022.116316,,94384.0,1615.0,1.7110951008645534,Wang2025 engineered
+SRR21778829,SRR21778829,Artificial,Lab-scale,Granular sludge,,25936.0,10.1016/j.aquaeng.2022.102303,S2,0.0,10.1016/j.aquaeng.2022.102303,,21542.0,258.0,1.1976603843654257,Wang2025 engineered
+SRR22964714,SRR22964714,Artificial,Lab-scale,Biofilm,,84776.0,10.1016/j.biortech.2023.129274,S2,0.0,10.1016/j.biortech.2023.129274,,56125.0,714.0,1.2721603563474388,Wang2025 engineered
+SRR22964718,SRR22964718,Artificial,Lab-scale,Biofilm,,82097.0,10.1016/j.biortech.2023.129274,S2,0.0,10.1016/j.biortech.2023.129274,,55491.0,610.0,1.09927736029266,Wang2025 engineered
+SRR23908886,SRR23908886,Artificial,Lab-scale,Planktonic cells,,53468.0,10.1016/j.jece.2023.111232,S2,0.0,10.1016/j.jece.2023.111232,,38633.0,9730.0,25.185722051096214,Wang2025 engineered
+SRR23908890,SRR23908890,Artificial,Lab-scale,Planktonic cells,,56629.0,10.1016/j.jece.2023.111232,S2,0.0,10.1016/j.jece.2023.111232,,44544.0,4338.0,9.738685344827584,Wang2025 engineered
+SRR23908893,SRR23908893,Artificial,Lab-scale,Planktonic cells,,38196.0,10.1016/j.jece.2023.111232,S2,0.0,10.1016/j.jece.2023.111232,,28150.0,5642.0,20.04262877442273,Wang2025 engineered
+SRR23908896,SRR23908896,Artificial,Lab-scale,Planktonic cells,,43557.0,10.1016/j.jece.2023.111232,S2,0.0,10.1016/j.jece.2023.111232,,33483.0,7952.0,23.749365349580383,Wang2025 engineered
+SRR24298229,SRR24298229,Artificial,Lab-scale,Granular sludge,,56868.0,10.1016/j.cej.2023.143449,S2,0.0,10.1016/j.cej.2023.143449,,39571.0,2488.0,6.287432715877789,Wang2025 engineered
+SRR24298230,SRR24298230,Artificial,Lab-scale,Granular sludge,,56623.0,10.1016/j.cej.2023.143449,S2,0.0,10.1016/j.cej.2023.143449,,36405.0,2650.0,7.279219887378107,Wang2025 engineered
+SRR24298231,SRR24298231,Artificial,Lab-scale,Granular sludge,,55965.0,10.1016/j.cej.2023.143449,S2,0.0,10.1016/j.cej.2023.143449,,34401.0,2561.0,7.4445510304933,Wang2025 engineered
+SRR24298232,SRR24298232,Artificial,Lab-scale,Granular sludge,,55298.0,10.1016/j.cej.2023.143449,S2,0.0,10.1016/j.cej.2023.143449,,31679.0,1814.0,5.726190851983964,Wang2025 engineered
+SRR24907589,SRR24907589,Artificial,Lab-scale,Flocculent sludge,,189758.0,10.1016/j.biortech.2023.129730,S2,0.0,10.1016/j.biortech.2023.129730,,88990.0,3704.0,4.162265423081245,Wang2025 engineered
+SRR24907590,SRR24907590,Artificial,Lab-scale,Flocculent sludge,,177594.0,10.1016/j.biortech.2023.129730,S2,0.0,10.1016/j.biortech.2023.129730,,19951.0,332.0,1.6640769886221245,Wang2025 engineered
+SRR25551433,SRR25551433,Artificial,Lab-scale,Biofilm,,44906.0,10.11606/T.18.2023.tde-18102023-163843,S2,0.0,10.11606/T.18.2023.tde-18102023-163843,,33419.0,1221.0,3.653610221730154,Wang2025 engineered
+SRR25551434,SRR25551434,Artificial,Lab-scale,Biofilm,,34164.0,10.11606/T.18.2023.tde-18102023-163843,S2,0.0,10.11606/T.18.2023.tde-18102023-163843,,20428.0,5180.0,25.35735265322107,Wang2025 engineered
+SRR25551435,SRR25551435,Artificial,Lab-scale,Biofilm,,31153.0,10.11606/T.18.2023.tde-18102023-163843,S2,0.0,10.11606/T.18.2023.tde-18102023-163843,,21592.0,2011.0,9.31363467951093,Wang2025 engineered
+SRR25551436,SRR25551436,Artificial,Lab-scale,Biofilm,,30780.0,10.11606/T.18.2023.tde-18102023-163843,S2,0.0,10.11606/T.18.2023.tde-18102023-163843,,20686.0,2253.0,10.891424151600116,Wang2025 engineered
+SRR25551437,SRR25551437,Artificial,Lab-scale,Biofilm,,33047.0,10.11606/T.18.2023.tde-18102023-163843,S2,0.0,10.11606/T.18.2023.tde-18102023-163843,,19387.0,339.0,1.7485944189405271,Wang2025 engineered
+SRR25551438,SRR25551438,Artificial,Lab-scale,Biofilm,,42789.0,10.11606/T.18.2023.tde-18102023-163843,S2,0.0,10.11606/T.18.2023.tde-18102023-163843,,27419.0,4672.0,17.039279331850178,Wang2025 engineered
+SRR25865535,SRR25865535,Artificial,Lab-scale,Flocculent sludge,,47308.0,10.1016/j.cej.2024.149634,S2,0.0,10.1016/j.cej.2024.149634,,29054.0,1196.0,4.11647277483307,Wang2025 engineered
+SRR26124894,SRR26124894,Artificial,Lab-scale,Granular sludge,,85129.0,10.1016/j.biortech.2023.129766,S2,0.0,10.1016/j.biortech.2023.129766,,65955.0,17691.0,26.82283375028429,Wang2025 engineered
+SRR26124895,SRR26124895,Artificial,Lab-scale,Granular sludge,,119113.0,10.1016/j.biortech.2023.129766,S2,0.0,10.1016/j.biortech.2023.129766,,93148.0,21572.0,23.158843990209128,Wang2025 engineered
+SRR26124896,SRR26124896,Artificial,Lab-scale,Granular sludge,,110157.0,10.1016/j.biortech.2023.129766,S2,0.0,10.1016/j.biortech.2023.129766,,84252.0,25463.0,30.22242795423254,Wang2025 engineered
+SRR26124897,SRR26124897,Artificial,Lab-scale,Granular sludge,,135391.0,10.1016/j.biortech.2023.129766,S2,0.0,10.1016/j.biortech.2023.129766,,104497.0,23301.0,22.29824779658746,Wang2025 engineered
+SRR26627804,SRR26627804,Artificial,Lab-scale,Granular sludge,,54291.0,10.1016/j.jwpe.2024.105456,S2,0.0,10.1016/j.jwpe.2024.105456,,40301.0,4358.0,10.813627453413067,Wang2025 engineered
+SRR26627855,SRR26627855,Artificial,Lab-scale,Granular sludge,,48155.0,10.1016/j.jwpe.2024.105456,S2,0.0,10.1016/j.jwpe.2024.105456,,31398.0,5638.0,17.95655774253137,Wang2025 engineered
+SRR26627856,SRR26627856,Artificial,Lab-scale,Granular sludge,,51060.0,10.1016/j.jwpe.2024.105456,S2,0.0,10.1016/j.jwpe.2024.105456,,36137.0,6368.0,17.62182804327974,Wang2025 engineered
+SRR27183667,SRR27183667,Artificial,Lab-scale,Flocculent sludge,,149526.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,105218.0,6828.0,6.489383945712711,Wang2025 engineered
+SRR27183668,SRR27183668,Artificial,Lab-scale,Flocculent sludge,,153117.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,106610.0,2548.0,2.390019697964544,Wang2025 engineered
+SRR27183669,SRR27183669,Artificial,Lab-scale,Flocculent sludge,,152362.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,109468.0,10649.0,9.72795702853802,Wang2025 engineered
+SRR27183675,SRR27183675,Artificial,Lab-scale,Biofilm,,149889.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,108353.0,1691.0,1.560639760781889,Wang2025 engineered
+SRR27183676,SRR27183676,Artificial,Lab-scale,Flocculent sludge,,157416.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,109383.0,15022.0,13.733395500214842,Wang2025 engineered
+SRR27183677,SRR27183677,Artificial,Lab-scale,Biofilm,,153080.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,113364.0,9613.0,8.479764299072016,Wang2025 engineered
+SRR27183679,SRR27183679,Artificial,Lab-scale,Biofilm,,153991.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,112127.0,14406.0,12.847931363543124,Wang2025 engineered
+SRR27183680,SRR27183680,Artificial,Lab-scale,Biofilm,,160981.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,115437.0,1350.0,1.169469061046285,Wang2025 engineered
+SRR27183681,SRR27183681,Artificial,Lab-scale,Biofilm,,150487.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,104569.0,6813.0,6.515315246392334,Wang2025 engineered
+SRR27183685,SRR27183685,Artificial,Lab-scale,Biofilm,,149701.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,111377.0,7433.0,6.673729764673137,Wang2025 engineered
+SRR27183686,SRR27183686,Artificial,Lab-scale,Flocculent sludge,,162767.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,120113.0,2469.0,2.055564343576465,Wang2025 engineered
+SRR27183687,SRR27183687,Artificial,Lab-scale,Biofilm,,155759.0,10.1021/acsestengg.4c00058,S2,0.0,10.1021/acsestengg.4c00058,,110777.0,17576.0,15.866109390938552,Wang2025 engineered
+SRR27285146,SRR27285146,Artificial,Lab-scale,Granular sludge,,216593.0,10.1016/j.biortech.2023.130280,S2,0.0,10.1016/j.biortech.2023.130280,,151242.0,66187.0,43.76231470094286,Wang2025 engineered
+SRR27285147,SRR27285147,Artificial,Lab-scale,Granular sludge,,178793.0,10.1016/j.biortech.2023.130280,S2,0.0,10.1016/j.biortech.2023.130280,,106106.0,14562.0,13.724011837219384,Wang2025 engineered
+SRR27285149,SRR27285149,Artificial,Lab-scale,Granular sludge,,69826.0,10.1016/j.biortech.2023.130280,S2,0.0,10.1016/j.biortech.2023.130280,,51062.0,2677.0,5.242646194821981,Wang2025 engineered
+SRR27558678,SRR27558678,Artificial,Lab-scale,Granular sludge,,56939.0,10.1016/j.scitotenv.2024.174121,S2,0.0,10.1016/j.scitotenv.2024.174121,,40280.0,2005.0,4.977656405163853,Wang2025 engineered
+SRR27558680,SRR27558680,Artificial,Lab-scale,Granular sludge,,54522.0,10.1016/j.scitotenv.2024.174121,S2,0.0,10.1016/j.scitotenv.2024.174121,,36304.0,1485.0,4.090458351696783,Wang2025 engineered
+SRR5802534,SRR5802534,Artificial,Lab-scale,Biofilm,,34164.0,10.1016/j.biortech.2017.07.124,S2,0.0,10.1016/j.biortech.2017.07.124,,21443.0,5531.0,25.79396539663293,Wang2025 engineered
+SRR5802554,SRR5802554,Artificial,Lab-scale,Biofilm,,89124.0,10.1016/j.biortech.2017.07.124,S2,0.0,10.1016/j.biortech.2017.07.124,,46712.0,3857.0,8.256978934749101,Wang2025 engineered
+SRR5802566,SRR5802566,Artificial,Lab-scale,Biofilm,,95304.0,10.1016/j.biortech.2017.07.124,S2,0.0,10.1016/j.biortech.2017.07.124,,51707.0,4236.0,8.192314386833504,Wang2025 engineered
+SRR5807741,SRR5807741,Artificial,Lab-scale,Biofilm,,31529.0,10.1016/j.biortech.2017.07.124,S2,0.0,10.1016/j.biortech.2017.07.124,,20874.0,5379.0,25.76889910893935,Wang2025 engineered
+SRR7166522,SRR7166522,Artificial,Lab-scale,Biofilm,,61818.0,10.1016/j.biortech.2018.05.096,S2,0.0,10.1016/j.biortech.2018.05.096,,36173.0,2783.0,7.693583612086362,Wang2025 engineered
+SRR7166524,SRR7166524,Artificial,Lab-scale,Biofilm,,61961.0,10.1016/j.biortech.2018.05.096,S2,0.0,10.1016/j.biortech.2018.05.096,,36514.0,3858.0,10.565810374103084,Wang2025 engineered
+SRR7609693,SRR7609693,Artificial,Lab-scale,Granular sludge,,38536.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,26504.0,10328.0,38.96770298822819,Wang2025 engineered
+SRR7609700,SRR7609700,Artificial,Lab-scale,Granular sludge,,32532.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,22269.0,10023.0,45.00875656742557,Wang2025 engineered
+SRR7609701,SRR7609701,Artificial,Lab-scale,Granular sludge,,29844.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,20965.0,9980.0,47.603148103982825,Wang2025 engineered
+SRR7609702,SRR7609702,Artificial,Lab-scale,Granular sludge,,42857.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,30536.0,16358.0,53.56955724390883,Wang2025 engineered
+SRR7609703,SRR7609703,Artificial,Lab-scale,Granular sludge,,40855.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,29446.0,13661.0,46.39339808462949,Wang2025 engineered
+SRR7609704,SRR7609704,Artificial,Lab-scale,Granular sludge,,34217.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,24043.0,10990.0,45.709769995424864,Wang2025 engineered
+SRR7609705,SRR7609705,Artificial,Lab-scale,Granular sludge,,29452.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,20832.0,10693.0,51.32968509984639,Wang2025 engineered
+SRR7609706,SRR7609706,Artificial,Lab-scale,Granular sludge,,40160.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,28679.0,10832.0,37.769796715366645,Wang2025 engineered
+SRR7609707,SRR7609707,Artificial,Lab-scale,Granular sludge,,29313.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,20616.0,6321.0,30.660651920838184,Wang2025 engineered
+SRR7609708,SRR7609708,Artificial,Lab-scale,Granular sludge,,43631.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,31734.0,17066.0,53.7782819688662,Wang2025 engineered
+SRR7609709,SRR7609709,Artificial,Lab-scale,Granular sludge,,41613.0,10.1016/j.watres.2020.116802,S2,0.0,10.1016/j.watres.2020.116802,,29798.0,13400.0,44.96946103765353,Wang2025 engineered
+SRR7700818,SRR7700818,Artificial,Lab-scale,Granular sludge,,96363.0,10.1016/j.watres.2018.11.070,S2,0.0,10.1016/j.watres.2018.11.070,,61026.0,10448.0,17.120571559663095,Wang2025 engineered
+SRR8359316,SRR8359316,Artificial,Lab-scale,Flocculent sludge,,33944.0,10.1016/j.biortech.2019.03.127,S2,0.0,10.1016/j.biortech.2019.03.127,,21220.0,1686.0,7.945334590009425,Wang2025 engineered
+SRR8359317,SRR8359317,Artificial,Lab-scale,Flocculent sludge,,36126.0,10.1016/j.biortech.2019.03.127,S2,0.0,10.1016/j.biortech.2019.03.127,,23473.0,7095.0,30.22621735611128,Wang2025 engineered
+Zhang2026_A0923,,Artificial,Lab-scale,Flocculent sludge,Enrichment reactor,,,,,10.6342/NTU202600468,,39148.0,20.0,0.05108817819556555,Artificial enrichment
+Zhang2026_A1022,,Artificial,Lab-scale,Flocculent sludge,Enrichment reactor,,,,,10.6342/NTU202600468,,57415.0,2565.0,4.467473656709919,Artificial enrichment
+Zhang2026_B1022,,Artificial,Lab-scale,Flocculent sludge,Enrichment reactor,,,,,10.6342/NTU202600468,,52920.0,565.0,1.0676492819349963,Artificial enrichment
+Zhang2026_BLFloatedSludge,,Artificial,Pilot or full scale,Flocculent sludge,WWTP activated sludge,,,,,10.6342/NTU202600468,,43916.0,322.0,0.7332179615629839,WWTP sludge
+Zhang2026_Haru-A,,Artificial,Lab-scale,Flocculent sludge,Enrichment reactor,,,,,10.6342/NTU202600468,,37472.0,67.0,0.178800170794193,Artificial enrichment
+Zhang2026_Haru-B,,Artificial,Lab-scale,Flocculent sludge,Enrichment reactor,,,,,10.6342/NTU202600468,,42250.0,1390.0,3.289940828402367,Artificial enrichment
+Zhang2026_Haru-L,,Artificial,Pilot or full scale,Flocculent sludge,WWTP activated sludge,,,,,10.6342/NTU202600468,,33808.0,4.0,0.011831519167061051,WWTP sludge
+Zhang2026_Haru-LS,,Artificial,Pilot or full scale,Flocculent sludge,WWTP activated sludge,,,,,10.6342/NTU202600468,,28604.0,4.0,0.013984058173682002,WWTP sludge
+Zhang2026_TWTAerobic,,Artificial,Pilot or full scale,Flocculent sludge,WWTP activated sludge,,,,,10.6342/NTU202600468,,58039.0,0.0,0.0,WWTP sludge
+Zhang2026_TWTAnaerobic,,Artificial,Pilot or full scale,Flocculent sludge,WWTP activated sludge,,,,,10.6342/NTU202600468,,42228.0,6.0,0.014208581983518044,WWTP sludge

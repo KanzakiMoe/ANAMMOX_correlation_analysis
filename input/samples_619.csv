@@ -1,0 +1,620 @@
+﻿sample_id,run_accession,system,scale_or_salinity,sample_type,reactor_type,clean_reads,source_reference,supplement_table,in_SRP108925
+CQAMX-1,,Artificial,Lab-scale,Granular sludge,EGSB,71690,,S1,
+CQAMX-2,,Artificial,Lab-scale,Granular sludge,EGSB,72121,,S1,
+CQAMX-3,,Artificial,Lab-scale,Granular sludge,EGSB,124906,,S1,
+CQAMX-4,,Artificial,Lab-scale,Granular sludge,EGSB,72914,,S1,
+CQAMX-5,,Artificial,Lab-scale,Granular sludge,EGSB,69620,,S1,
+CQAMX-6,,Artificial,Lab-scale,Granular sludge,MBR,57699,,S1,
+CQAMX-7,,Artificial,Lab-scale,Granular sludge,MBR,68896,,S1,
+CQAMX-8,,Artificial,Lab-scale,Granular sludge,MBR,40033,,S1,
+CQAMX-9,,Artificial,Lab-scale,Granular sludge,EGSB,52240,,S1,
+CQAMX-10,,Artificial,Lab-scale,Granular sludge,EGSB,57418,,S1,
+CQAMX-11,,Artificial,Lab-scale,Granular sludge,EGSB,55954,,S1,
+CQAMX-12,,Artificial,Lab-scale,Granular sludge,EGSB,53394,,S1,
+CQAMX-13,,Artificial,Lab-scale,Granular sludge,EGSB,93737,,S1,
+CQAMX-14,,Artificial,Lab-scale,Granular sludge,SBR,62351,,S1,
+CQAMX-15,,Artificial,Lab-scale,Granular sludge,SBR,66312,,S1,
+CQAMX-16,,Artificial,Lab-scale,Granular sludge,SBR,80231,,S1,
+CQAMX-17,,Artificial,Lab-scale,Granular sludge,SBR,63317,,S1,
+CQAMX-18,,Artificial,Lab-scale,Granular sludge,EGSB,53312,,S1,
+CQAMX-19,,Artificial,Lab-scale,Granular sludge,EGSB,56587,,S1,
+CQAMX-20,,Artificial,Lab-scale,Granular sludge,EGSB,43852,,S1,
+CQAMX-21,,Artificial,Lab-scale,Granular sludge,EGSB,44173,,S1,
+CQAMX-22,,Artificial,Lab-scale,Planktonic cells,SBR,42328,,S1,
+CQAMX-23,,Artificial,Lab-scale,Planktonic cells,SBR,53399,,S1,
+CQAMX-24,,Artificial,Lab-scale,Planktonic cells,SBR,47688,,S1,
+CQAMX-25,,Artificial,Lab-scale,Planktonic cells,SBR,54248,,S1,
+CQAMX-26,,Artificial,Lab-scale,Granular sludge,EGSB,73496,,S1,
+CQAMX-27,,Artificial,Lab-scale,Planktonic cells,MBR,60767,,S1,
+CQAMX-28,,Artificial,Lab-scale,Planktonic cells,MBR,57461,,S1,
+CQAMX-29,,Artificial,Lab-scale,Planktonic cells,MBR,57981,,S1,
+CQAMX-30,,Artificial,Lab-scale,Planktonic cells,MBR,53851,,S1,
+CQAMX-31,,Artificial,Lab-scale,Planktonic cells,MBR,57570,,S1,
+CQAMX-32,,Artificial,Lab-scale,Planktonic cells,MBR,55655,,S1,
+CQAMX-33,,Artificial,Lab-scale,Planktonic cells,MBR,56189,,S1,
+CQAMX-34,,Artificial,Lab-scale,Granular sludge,EGSB,69159,,S1,
+CQAMX-35,,Artificial,Lab-scale,Granular sludge,EGSB,67803,,S1,
+CQAMX-36,,Artificial,Lab-scale,Granular sludge,EGSB,63326,,S1,
+CQAMX-37,,Artificial,Lab-scale,Granular sludge,EGSB,59234,,S1,
+CQAMX-38,,Artificial,Lab-scale,Granular sludge,EGSB,66033,,S1,
+CQAMX-39,,Artificial,Lab-scale,Granular sludge,EGSB,55755,,S1,
+CQAMX-40,,Artificial,Lab-scale,Granular sludge,EGSB,67215,,S1,
+CQAMX-41,,Artificial,Lab-scale,Granular sludge,EGSB,58834,,S1,
+CQAMX-42,,Artificial,Lab-scale,Granular sludge,EGSB,71071,,S1,
+CQAMX-43,,Artificial,Lab-scale,Granular sludge,EGSB,61129,,S1,
+CQAMX-44,,Artificial,Lab-scale,Granular sludge,EGSB,50411,,S1,
+CQAMX-45,,Artificial,Lab-scale,Granular sludge,EGSB,60159,,S1,
+CQAMX-46,,Artificial,Lab-scale,Granular sludge,SBR,50355,,S1,
+CQAMX-47,,Artificial,Lab-scale,Granular sludge,SBR,57710,,S1,
+CQAMX-48,,Artificial,Lab-scale,Granular sludge,SBR,47590,,S1,
+CQAMX-49,,Artificial,Lab-scale,Granular sludge,SBR,60762,,S1,
+CQAMX-50,,Artificial,Lab-scale,Granular sludge,EGSB,253057,,S1,
+CQAMX-51,,Artificial,Lab-scale,Granular sludge,EGSB,44443,,S1,
+CQAMX-52,,Artificial,Lab-scale,Granular sludge,EGSB,70410,,S1,
+CQAMX-53,,Artificial,Lab-scale,Granular sludge,EGSB,75009,,S1,
+CQAMX-54,,Artificial,Lab-scale,Granular sludge,EGSB,75297,,S1,
+CQAMX-55,,Artificial,Lab-scale,Granular sludge,EGSB,84110,,S1,
+CQAMX-56,,Artificial,Lab-scale,Granular sludge,EGSB,84798,,S1,
+CQAMX-57,,Artificial,Lab-scale,Granular sludge,EGSB,84279,,S1,
+CQAMX-58,,Artificial,Lab-scale,Granular sludge,EGSB,79043,,S1,
+CQAMX-59,,Artificial,Lab-scale,Granular sludge,EGSB,71455,,S1,
+CQAMX-60,,Artificial,Lab-scale,Granular sludge,EGSB,87025,,S1,
+CQAMX-61,,Artificial,Lab-scale,Granular sludge,EGSB,81456,,S1,
+CQAMX-62,,Artificial,Lab-scale,Granular sludge,EGSB,73575,,S1,
+CQAMX-63,,Artificial,Lab-scale,Granular sludge,EGSB,88805,,S1,
+CQAMX-64,,Artificial,Lab-scale,Granular sludge,EGSB,92537,,S1,
+CQAMX-65,,Artificial,Lab-scale,Granular sludge,EGSB,98439,,S1,
+CQAMX-66,,Artificial,Lab-scale,Planktonic cells,MBR,52973,,S1,
+CQAMX-67,,Artificial,Lab-scale,Planktonic cells,MBR,55260,,S1,
+CQAMX-68,,Artificial,Lab-scale,Planktonic cells,MBR,55823,,S1,
+CQAMX-69,,Artificial,Lab-scale,Planktonic cells,MBR,52557,,S1,
+CQAMX-70,,Artificial,Lab-scale,Biofilm,MBR,52700,,S1,
+CQAMX-71,,Artificial,Lab-scale,Planktonic cells,MBR,50572,,S1,
+CQAMX-72,,Artificial,Lab-scale,Planktonic cells,MBR,52229,,S1,
+CQAMX-73,,Artificial,Lab-scale,Planktonic cells,MBR,57764,,S1,
+CQAMX-74,,Artificial,Lab-scale,Planktonic cells,MBR,53652,,S1,
+CQAMX-75,,Artificial,Lab-scale,Biofilm,MBR,49899,,S1,
+CQAMX-76,,Artificial,Lab-scale,Granular sludge,SBR,58703,,S1,
+CQAMX-77,,Artificial,Lab-scale,Granular sludge,SBR,62006,,S1,
+CQAMX-78,,Artificial,Lab-scale,Granular sludge,SBR,57241,,S1,
+CQAMX-79,,Artificial,Lab-scale,Granular sludge,SBR,50448,,S1,
+CQAMX-80,,Artificial,Lab-scale,Granular sludge,SBR,57194,,S1,
+CQAMX-81,,Artificial,Lab-scale,Granular sludge,SBR,59970,,S1,
+CQAMX-82,,Artificial,Lab-scale,Granular sludge,SBR,53802,,S1,
+CQAMX-83,,Artificial,Lab-scale,Granular sludge,SBR,59413,,S1,
+CQAMX-84,,Artificial,Lab-scale,Granular sludge,SBR,57159,,S1,
+CQAMX-85,,Artificial,Lab-scale,Granular sludge,SBR,56320,,S1,
+CQAMX-86,,Artificial,Lab-scale,Granular sludge,SBR,57563,,S1,
+CQAMX-87,,Artificial,Lab-scale,Granular sludge,SBR,47770,,S1,
+CQAMX-88,,Artificial,Lab-scale,Granular sludge,SBR,58074,,S1,
+CQAMX-89,,Artificial,Lab-scale,Granular sludge,SBR,57919,,S1,
+CQAMX-90,,Artificial,Lab-scale,Granular sludge,SBR,53558,,S1,
+CQAMX-91,,Artificial,Lab-scale,Granular sludge,SBR,59194,,S1,
+CQAMX-92,,Artificial,Lab-scale,Granular sludge,SBR,56240,,S1,
+CQAMX-93,,Artificial,Lab-scale,Granular sludge,SBR,59139,,S1,
+CQAMX-94,,Artificial,Lab-scale,Granular sludge,SBR,63038,,S1,
+SRR10230798,SRR10230798,Artificial,Lab-scale,Flocculent sludge,,35506,NA,S2,0
+SRR10394538,SRR10394538,Artificial,Lab-scale,Flocculent sludge,,21249,10.1016/j.ibiod.2020.105086,S2,0
+SRR10850428,SRR10850428,Artificial,Lab-scale,Flocculent sludge,,64751,NA,S2,0
+SRR10850438,SRR10850438,Artificial,Lab-scale,Biofilm,,48575,NA,S2,0
+SRR10850440,SRR10850440,Artificial,Lab-scale,Biofilm,,53448,NA,S2,0
+SRR10850441,SRR10850441,Artificial,Lab-scale,Biofilm,,32493,NA,S2,0
+SRR10850442,SRR10850442,Artificial,Lab-scale,Biofilm,,59742,NA,S2,0
+SRR10850444,SRR10850444,Artificial,Lab-scale,Biofilm,,56349,NA,S2,0
+SRR10850445,SRR10850445,Artificial,Lab-scale,Biofilm,,33027,NA,S2,0
+SRR10850446,SRR10850446,Artificial,Lab-scale,Biofilm,,36208,NA,S2,0
+SRR10850447,SRR10850447,Artificial,Lab-scale,Biofilm,,86147,NA,S2,0
+SRR10850449,SRR10850449,Artificial,Lab-scale,Biofilm,,54520,NA,S2,0
+SRR10850450,SRR10850450,Artificial,Lab-scale,Biofilm,,151917,NA,S2,0
+SRR10850451,SRR10850451,Artificial,Lab-scale,Biofilm,,39768,NA,S2,0
+SRR10850452,SRR10850452,Artificial,Lab-scale,Biofilm,,67319,NA,S2,0
+SRR10850454,SRR10850454,Artificial,Lab-scale,Biofilm,,63391,NA,S2,0
+SRR10850455,SRR10850455,Artificial,Lab-scale,Biofilm,,54586,NA,S2,0
+SRR10850456,SRR10850456,Artificial,Lab-scale,Biofilm,,35037,NA,S2,0
+SRR10850457,SRR10850457,Artificial,Lab-scale,Biofilm,,74497,NA,S2,0
+SRR10850466,SRR10850466,Artificial,Lab-scale,Biofilm,,50276,NA,S2,0
+SRR11248321,SRR11248321,Artificial,Lab-scale,Granular sludge,,51395,10.1016/j.ecoenv.2022.113343,S2,0
+SRR11677943,SRR11677943,Artificial,Pilot or full scale,Biofilm,,56632,NA,S2,0
+SRR11677944,SRR11677944,Artificial,Pilot or full scale,Biofilm,,63490,NA,S2,0
+SRR11774534,SRR11774534,Artificial,Lab-scale,Biofilm,,33223,10.1016/j.scitotenv.2020.137984,S2,0
+SRR11855398,SRR11855398,Natural,Non-saline,Non-saline sediment,,145391,NA,S2,0
+SRR11855406,SRR11855406,Natural,Non-saline,Non-saline sediment,,131667,NA,S2,0
+SRR11855409,SRR11855409,Natural,Non-saline,Non-saline sediment,,203156,NA,S2,0
+SRR11855413,SRR11855413,Natural,Non-saline,Non-saline sediment,,152340,NA,S2,0
+SRR11855414,SRR11855414,Natural,Non-saline,Non-saline sediment,,142634,NA,S2,0
+SRR11855415,SRR11855415,Natural,Non-saline,Non-saline sediment,,151819,NA,S2,0
+SRR11855417,SRR11855417,Natural,Non-saline,Non-saline sediment,,147348,NA,S2,0
+SRR11855418,SRR11855418,Natural,Non-saline,Non-saline sediment,,152127,NA,S2,0
+SRR11855422,SRR11855422,Natural,Non-saline,Non-saline sediment,,170280,NA,S2,0
+SRR11855423,SRR11855423,Natural,Non-saline,Non-saline sediment,,123556,NA,S2,0
+SRR11855427,SRR11855427,Natural,Non-saline,Non-saline sediment,,113678,NA,S2,0
+SRR11914102,SRR11914102,Artificial,Pilot or full scale,Biofilm,,65179,10.1016/j.watres.2021.117225,S2,0
+SRR11914103,SRR11914103,Artificial,Pilot or full scale,Biofilm,,74557,10.1016/j.watres.2021.117225,S2,0
+SRR11914104,SRR11914104,Artificial,Pilot or full scale,Biofilm,,71710,10.1016/j.watres.2021.117225,S2,0
+SRR11914105,SRR11914105,Artificial,Pilot or full scale,Biofilm,,65630,10.1016/j.watres.2021.117225,S2,0
+SRR11914106,SRR11914106,Artificial,Pilot or full scale,Biofilm,,68786,10.1016/j.watres.2021.117225,S2,0
+SRR11914107,SRR11914107,Artificial,Pilot or full scale,Biofilm,,65032,10.1016/j.watres.2021.117225,S2,0
+SRR11914108,SRR11914108,Artificial,Pilot or full scale,Biofilm,,72118,10.1016/j.watres.2021.117225,S2,0
+SRR11914109,SRR11914109,Artificial,Pilot or full scale,Biofilm,,69639,10.1016/j.watres.2021.117225,S2,0
+SRR11914110,SRR11914110,Artificial,Pilot or full scale,Biofilm,,72677,10.1016/j.watres.2021.117225,S2,0
+SRR11914111,SRR11914111,Artificial,Pilot or full scale,Biofilm,,69100,10.1016/j.watres.2021.117225,S2,0
+SRR11914113,SRR11914113,Artificial,Pilot or full scale,Biofilm,,72200,10.1016/j.watres.2021.117225,S2,0
+SRR11914114,SRR11914114,Artificial,Pilot or full scale,Biofilm,,75501,10.1016/j.watres.2021.117225,S2,0
+SRR11914115,SRR11914115,Artificial,Pilot or full scale,Biofilm,,71246,10.1016/j.watres.2021.117225,S2,0
+SRR11914117,SRR11914117,Artificial,Pilot or full scale,Biofilm,,74698,10.1016/j.watres.2021.117225,S2,0
+SRR11914118,SRR11914118,Artificial,Pilot or full scale,Biofilm,,71513,10.1016/j.watres.2021.117225,S2,0
+SRR11914119,SRR11914119,Artificial,Pilot or full scale,Biofilm,,67995,10.1016/j.watres.2021.117225,S2,0
+SRR11914120,SRR11914120,Artificial,Pilot or full scale,Biofilm,,66683,10.1016/j.watres.2021.117225,S2,0
+SRR11914121,SRR11914121,Artificial,Pilot or full scale,Biofilm,,64185,10.1016/j.watres.2021.117225,S2,0
+SRR11914122,SRR11914122,Artificial,Pilot or full scale,Biofilm,,58058,10.1016/j.watres.2021.117225,S2,0
+SRR11914124,SRR11914124,Artificial,Pilot or full scale,Biofilm,,62379,10.1016/j.watres.2021.117225,S2,0
+SRR11914125,SRR11914125,Artificial,Pilot or full scale,Biofilm,,68066,10.1016/j.watres.2021.117225,S2,0
+SRR11914126,SRR11914126,Artificial,Pilot or full scale,Biofilm,,64372,10.1016/j.watres.2021.117225,S2,0
+SRR11914130,SRR11914130,Artificial,Pilot or full scale,Biofilm,,72504,10.1016/j.watres.2021.117225,S2,0
+SRR11914131,SRR11914131,Artificial,Pilot or full scale,Biofilm,,71254,10.1016/j.watres.2021.117225,S2,0
+SRR11914132,SRR11914132,Artificial,Pilot or full scale,Biofilm,,67814,10.1016/j.watres.2021.117225,S2,0
+SRR11914133,SRR11914133,Artificial,Pilot or full scale,Biofilm,,65062,10.1016/j.watres.2021.117225,S2,0
+SRR11914135,SRR11914135,Artificial,Pilot or full scale,Biofilm,,66898,10.1016/j.watres.2021.117225,S2,0
+SRR11914136,SRR11914136,Artificial,Pilot or full scale,Biofilm,,68412,10.1016/j.watres.2021.117225,S2,0
+SRR11914137,SRR11914137,Artificial,Pilot or full scale,Biofilm,,64936,10.1016/j.watres.2021.117225,S2,0
+SRR11914138,SRR11914138,Artificial,Pilot or full scale,Biofilm,,62787,10.1016/j.watres.2021.117225,S2,0
+SRR11914139,SRR11914139,Artificial,Pilot or full scale,Biofilm,,62552,10.1016/j.watres.2021.117225,S2,0
+SRR11914140,SRR11914140,Artificial,Pilot or full scale,Biofilm,,74759,10.1016/j.watres.2021.117225,S2,0
+SRR11914142,SRR11914142,Artificial,Pilot or full scale,Biofilm,,67213,10.1016/j.watres.2021.117225,S2,0
+SRR11914143,SRR11914143,Artificial,Pilot or full scale,Biofilm,,63967,10.1016/j.watres.2021.117225,S2,0
+SRR11914144,SRR11914144,Artificial,Pilot or full scale,Biofilm,,70004,10.1016/j.watres.2021.117225,S2,0
+SRR11914146,SRR11914146,Artificial,Pilot or full scale,Biofilm,,61628,10.1016/j.watres.2021.117225,S2,0
+SRR11914148,SRR11914148,Artificial,Pilot or full scale,Biofilm,,64913,10.1016/j.watres.2021.117225,S2,0
+SRR11914149,SRR11914149,Artificial,Pilot or full scale,Biofilm,,74649,10.1016/j.watres.2021.117225,S2,0
+SRR11914150,SRR11914150,Artificial,Pilot or full scale,Biofilm,,63760,10.1016/j.watres.2021.117225,S2,0
+SRR11914151,SRR11914151,Artificial,Pilot or full scale,Biofilm,,61695,10.1016/j.watres.2021.117225,S2,0
+SRR11914153,SRR11914153,Artificial,Pilot or full scale,Biofilm,,65211,10.1016/j.watres.2021.117225,S2,0
+SRR11914154,SRR11914154,Artificial,Pilot or full scale,Biofilm,,63568,10.1016/j.watres.2021.117225,S2,0
+SRR11914155,SRR11914155,Artificial,Pilot or full scale,Biofilm,,68947,10.1016/j.watres.2021.117225,S2,0
+SRR11914164,SRR11914164,Artificial,Pilot or full scale,Biofilm,,63116,10.1016/j.watres.2021.117225,S2,0
+SRR11914165,SRR11914165,Artificial,Pilot or full scale,Biofilm,,62845,10.1016/j.watres.2021.117225,S2,0
+SRR11914166,SRR11914166,Artificial,Pilot or full scale,Biofilm,,60638,10.1016/j.watres.2021.117225,S2,0
+SRR11914199,SRR11914199,Artificial,Pilot or full scale,Biofilm,,69399,10.1016/j.watres.2021.117225,S2,0
+SRR11914200,SRR11914200,Artificial,Pilot or full scale,Biofilm,,62468,10.1016/j.watres.2021.117225,S2,0
+SRR12044170,SRR12044170,Artificial,Lab-scale,Biofilm,,68397,NA,S2,0
+SRR12044171,SRR12044171,Artificial,Lab-scale,Biofilm,,69280,NA,S2,0
+SRR12044172,SRR12044172,Artificial,Lab-scale,Biofilm,,68434,NA,S2,0
+SRR12044173,SRR12044173,Artificial,Lab-scale,Biofilm,,67939,NA,S2,0
+SRR12044174,SRR12044174,Artificial,Lab-scale,Biofilm,,68967,NA,S2,0
+SRR12044175,SRR12044175,Artificial,Lab-scale,Biofilm,,68791,NA,S2,0
+SRR12044176,SRR12044176,Artificial,Lab-scale,Biofilm,,68452,NA,S2,0
+SRR12044177,SRR12044177,Artificial,Lab-scale,Biofilm,,68660,NA,S2,0
+SRR12044178,SRR12044178,Artificial,Lab-scale,Biofilm,,69119,NA,S2,0
+SRR12044179,SRR12044179,Artificial,Lab-scale,Biofilm,,68192,NA,S2,0
+SRR12044180,SRR12044180,Artificial,Lab-scale,Biofilm,,67804,NA,S2,0
+SRR12044181,SRR12044181,Artificial,Lab-scale,Biofilm,,68191,NA,S2,0
+SRR12044182,SRR12044182,Artificial,Lab-scale,Biofilm,,67837,NA,S2,0
+SRR12044183,SRR12044183,Artificial,Lab-scale,Biofilm,,68270,NA,S2,0
+SRR12044184,SRR12044184,Artificial,Lab-scale,Biofilm,,68397,NA,S2,0
+SRR12044185,SRR12044185,Artificial,Lab-scale,Biofilm,,67944,NA,S2,0
+SRR12044186,SRR12044186,Artificial,Lab-scale,Biofilm,,68435,NA,S2,0
+SRR12044187,SRR12044187,Artificial,Lab-scale,Biofilm,,67924,NA,S2,0
+SRR12044188,SRR12044188,Artificial,Lab-scale,Biofilm,,69218,NA,S2,0
+SRR12044189,SRR12044189,Artificial,Lab-scale,Biofilm,,68523,NA,S2,0
+SRR12044190,SRR12044190,Artificial,Lab-scale,Biofilm,,68641,NA,S2,0
+SRR12044191,SRR12044191,Artificial,Lab-scale,Biofilm,,68456,NA,S2,0
+SRR12044192,SRR12044192,Artificial,Lab-scale,Biofilm,,68509,NA,S2,0
+SRR12044193,SRR12044193,Artificial,Lab-scale,Biofilm,,68680,NA,S2,0
+SRR12044194,SRR12044194,Artificial,Lab-scale,Biofilm,,68507,NA,S2,0
+SRR12044195,SRR12044195,Artificial,Lab-scale,Biofilm,,68993,NA,S2,0
+SRR12044196,SRR12044196,Artificial,Lab-scale,Biofilm,,68533,NA,S2,0
+SRR12044197,SRR12044197,Artificial,Lab-scale,Biofilm,,68168,NA,S2,0
+SRR12044198,SRR12044198,Artificial,Lab-scale,Biofilm,,68825,NA,S2,0
+SRR12044199,SRR12044199,Artificial,Lab-scale,Biofilm,,68682,NA,S2,0
+SRR12044200,SRR12044200,Artificial,Lab-scale,Biofilm,,68186,NA,S2,0
+SRR12044201,SRR12044201,Artificial,Lab-scale,Biofilm,,68399,NA,S2,0
+SRR12044202,SRR12044202,Artificial,Lab-scale,Biofilm,,68723,NA,S2,0
+SRR12044203,SRR12044203,Artificial,Lab-scale,Biofilm,,68286,NA,S2,0
+SRR12044204,SRR12044204,Artificial,Lab-scale,Biofilm,,69117,NA,S2,0
+SRR12044205,SRR12044205,Artificial,Lab-scale,Biofilm,,68104,NA,S2,0
+SRR12044206,SRR12044206,Artificial,Lab-scale,Biofilm,,67607,NA,S2,0
+SRR12044207,SRR12044207,Artificial,Lab-scale,Biofilm,,67699,NA,S2,0
+SRR12044208,SRR12044208,Artificial,Lab-scale,Biofilm,,67518,NA,S2,0
+SRR12044209,SRR12044209,Artificial,Lab-scale,Biofilm,,67974,NA,S2,0
+SRR12044210,SRR12044210,Artificial,Lab-scale,Biofilm,,68358,NA,S2,0
+SRR12044211,SRR12044211,Artificial,Lab-scale,Biofilm,,67825,NA,S2,0
+SRR12044212,SRR12044212,Artificial,Lab-scale,Biofilm,,67697,NA,S2,0
+SRR12044213,SRR12044213,Artificial,Lab-scale,Biofilm,,68255,NA,S2,0
+SRR12044214,SRR12044214,Artificial,Lab-scale,Biofilm,,68927,NA,S2,0
+SRR12044215,SRR12044215,Artificial,Lab-scale,Biofilm,,68755,NA,S2,0
+SRR12044216,SRR12044216,Artificial,Lab-scale,Biofilm,,68878,NA,S2,0
+SRR12044217,SRR12044217,Artificial,Lab-scale,Biofilm,,68333,NA,S2,0
+SRR12044218,SRR12044218,Artificial,Lab-scale,Biofilm,,69042,NA,S2,0
+SRR12044219,SRR12044219,Artificial,Lab-scale,Biofilm,,68852,NA,S2,0
+SRR12044220,SRR12044220,Artificial,Lab-scale,Biofilm,,67847,NA,S2,0
+SRR12044221,SRR12044221,Artificial,Lab-scale,Biofilm,,68646,NA,S2,0
+SRR12152207,SRR12152207,Artificial,Lab-scale,Biofilm,,87946,10.1007/s00449-021-02564-0,S2,0
+SRR12339031,SRR12339031,Artificial,Pilot or full scale,Flocculent sludge,,129744,NA,S2,0
+SRR12339033,SRR12339033,Artificial,Pilot or full scale,Flocculent sludge,,130077,NA,S2,0
+SRR12489534,SRR12489534,Artificial,Lab-scale,Granular sludge,,70700,NA,S2,0
+SRR12489535,SRR12489535,Artificial,Lab-scale,Granular sludge,,66211,NA,S2,0
+SRR12539029,SRR12539029,Artificial,Lab-scale,Granular sludge,,33360,10.1016/j.watres.2020.116540,S2,0
+SRR12539030,SRR12539030,Artificial,Lab-scale,Granular sludge,,37079,10.1016/j.watres.2020.116540,S2,0
+SRR12539033,SRR12539033,Artificial,Lab-scale,Granular sludge,,33012,10.1016/j.watres.2020.116540,S2,0
+SRR12539034,SRR12539034,Artificial,Lab-scale,Granular sludge,,32117,10.1016/j.watres.2020.116540,S2,0
+SRR12539035,SRR12539035,Artificial,Lab-scale,Granular sludge,,55136,10.1016/j.watres.2020.116540,S2,0
+SRR12539036,SRR12539036,Artificial,Lab-scale,Granular sludge,,51879,10.1016/j.watres.2020.116540,S2,0
+SRR12539039,SRR12539039,Artificial,Lab-scale,Granular sludge,,54027,10.1016/j.watres.2020.116540,S2,0
+SRR12539040,SRR12539040,Artificial,Lab-scale,Granular sludge,,39730,10.1016/j.watres.2020.116540,S2,0
+SRR12539041,SRR12539041,Artificial,Lab-scale,Granular sludge,,45050,10.1016/j.watres.2020.116540,S2,0
+SRR12539045,SRR12539045,Artificial,Lab-scale,Granular sludge,,27884,10.1016/j.watres.2020.116540,S2,0
+SRR12539046,SRR12539046,Artificial,Lab-scale,Granular sludge,,42600,10.1016/j.watres.2020.116540,S2,0
+SRR12539047,SRR12539047,Artificial,Lab-scale,Granular sludge,,40559,10.1016/j.watres.2020.116540,S2,0
+SRR12539048,SRR12539048,Artificial,Lab-scale,Granular sludge,,49618,10.1016/j.watres.2020.116540,S2,0
+SRR12539052,SRR12539052,Artificial,Lab-scale,Granular sludge,,45553,10.1016/j.watres.2020.116540,S2,0
+SRR12539053,SRR12539053,Artificial,Lab-scale,Granular sludge,,50444,10.1016/j.watres.2020.116540,S2,0
+SRR12539054,SRR12539054,Artificial,Lab-scale,Granular sludge,,39890,10.1016/j.watres.2020.116540,S2,0
+SRR12539060,SRR12539060,Artificial,Lab-scale,Granular sludge,,35474,10.1016/j.watres.2020.116540,S2,0
+SRR12539063,SRR12539063,Artificial,Lab-scale,Granular sludge,,33361,10.1016/j.watres.2020.116540,S2,0
+SRR12539065,SRR12539065,Artificial,Lab-scale,Granular sludge,,35710,10.1016/j.watres.2020.116540,S2,0
+SRR12539066,SRR12539066,Artificial,Lab-scale,Granular sludge,,30468,10.1016/j.watres.2020.116540,S2,0
+SRR12730215,SRR12730215,Artificial,Lab-scale,Flocculent sludge,,90335,10.1016/j.biortech.2020.124405,S2,0
+SRR12730218,SRR12730218,Artificial,Lab-scale,Flocculent sludge,,35986,10.1016/j.biortech.2020.124405,S2,0
+SRR12906869,SRR12906869,Artificial,Lab-scale,Granular sludge,,56240,10.1016/j.watres.2021.116874,S2,0
+SRR12906870,SRR12906870,Artificial,Lab-scale,Granular sludge,,49378,10.1016/j.watres.2021.116875,S2,0
+SRR12906871,SRR12906871,Artificial,Lab-scale,Granular sludge,,50261,10.1016/j.watres.2021.116876,S2,0
+SRR12906872,SRR12906872,Artificial,Lab-scale,Granular sludge,,54763,10.1016/j.watres.2021.116877,S2,0
+SRR12906873,SRR12906873,Artificial,Lab-scale,Granular sludge,,55135,10.1016/j.watres.2021.116878,S2,0
+SRR13298350,SRR13298350,Artificial,Lab-scale,Granular sludge,,42055,NA,S2,0
+SRR13492910,SRR13492910,Artificial,Lab-scale,Biofilm,,37271,NA,S2,0
+SRR13518548,SRR13518548,Artificial,Lab-scale,Granular sludge,,41122,NA,S2,0
+SRR13753799,SRR13753799,Artificial,Lab-scale,Granular sludge,,41304,NA,S2,0
+SRR13920389,SRR13920389,Artificial,Lab-scale,Biofilm,,56998,NA,S2,0
+SRR13920390,SRR13920390,Artificial,Lab-scale,Biofilm,,51093,NA,S2,0
+SRR13920392,SRR13920392,Artificial,Lab-scale,Biofilm,,59218,NA,S2,0
+SRR13972271,SRR13972271,Artificial,Lab-scale,Biofilm,,61739,NA,S2,0
+SRR13972272,SRR13972272,Artificial,Lab-scale,Biofilm,,69485,NA,S2,0
+SRR13972273,SRR13972273,Artificial,Lab-scale,Biofilm,,51559,NA,S2,0
+SRR13972274,SRR13972274,Artificial,Lab-scale,Biofilm,,52638,NA,S2,0
+SRR13972275,SRR13972275,Artificial,Lab-scale,Biofilm,,56608,NA,S2,0
+SRR13972276,SRR13972276,Artificial,Lab-scale,Biofilm,,62157,NA,S2,0
+SRR13972278,SRR13972278,Artificial,Lab-scale,Biofilm,,63053,NA,S2,0
+SRR13972279,SRR13972279,Artificial,Lab-scale,Biofilm,,64272,NA,S2,0
+SRR13972281,SRR13972281,Artificial,Lab-scale,Biofilm,,69957,NA,S2,0
+SRR13972286,SRR13972286,Artificial,Lab-scale,Biofilm,,41679,NA,S2,0
+SRR13972288,SRR13972288,Artificial,Lab-scale,Biofilm,,70578,NA,S2,0
+SRR13972289,SRR13972289,Artificial,Lab-scale,Biofilm,,70739,NA,S2,0
+SRR13972290,SRR13972290,Artificial,Lab-scale,Biofilm,,70873,NA,S2,0
+SRR13972292,SRR13972292,Artificial,Lab-scale,Biofilm,,54854,NA,S2,0
+SRR13972293,SRR13972293,Artificial,Lab-scale,Biofilm,,47576,NA,S2,0
+SRR13972295,SRR13972295,Artificial,Lab-scale,Biofilm,,67915,NA,S2,0
+SRR13972296,SRR13972296,Artificial,Lab-scale,Biofilm,,66171,NA,S2,0
+SRR13972297,SRR13972297,Artificial,Lab-scale,Biofilm,,60043,NA,S2,0
+SRR13972298,SRR13972298,Artificial,Lab-scale,Biofilm,,64203,NA,S2,0
+SRR13972299,SRR13972299,Artificial,Lab-scale,Biofilm,,67107,NA,S2,0
+SRR13972300,SRR13972300,Artificial,Lab-scale,Biofilm,,62493,NA,S2,0
+SRR13972302,SRR13972302,Artificial,Lab-scale,Biofilm,,50934,NA,S2,0
+SRR13972303,SRR13972303,Artificial,Lab-scale,Biofilm,,72196,NA,S2,0
+SRR13972304,SRR13972304,Artificial,Lab-scale,Biofilm,,44471,NA,S2,0
+SRR13972306,SRR13972306,Artificial,Lab-scale,Biofilm,,70254,NA,S2,0
+SRR13972307,SRR13972307,Artificial,Lab-scale,Biofilm,,69673,NA,S2,0
+SRR13972308,SRR13972308,Artificial,Lab-scale,Biofilm,,70521,NA,S2,0
+SRR13972311,SRR13972311,Artificial,Lab-scale,Biofilm,,63943,NA,S2,0
+SRR13972312,SRR13972312,Artificial,Lab-scale,Biofilm,,140465,NA,S2,0
+SRR13972313,SRR13972313,Artificial,Lab-scale,Biofilm,,55493,NA,S2,0
+SRR14306859,SRR14306859,Artificial,Lab-scale,Granular sludge,,45249,10.1016/j.scitotenv.2021.148681,S2,0
+SRR14306860,SRR14306860,Artificial,Lab-scale,Granular sludge,,66255,10.1016/j.scitotenv.2021.148681,S2,0
+SRR14306861,SRR14306861,Artificial,Lab-scale,Granular sludge,,57511,10.1016/j.scitotenv.2021.148681,S2,0
+SRR14306862,SRR14306862,Artificial,Lab-scale,Granular sludge,,61268,10.1016/j.scitotenv.2021.148681,S2,0
+SRR14521599,SRR14521599,Artificial,Lab-scale,Granular sludge,,23911,NA,S2,0
+SRR14521600,SRR14521600,Artificial,Lab-scale,Granular sludge,,17242,NA,S2,0
+SRR14597168,SRR14597168,Artificial,Lab-scale,Flocculent sludge,,211204,10.1016/j.jece.2021.107028,S2,0
+SRR14597169,SRR14597169,Artificial,Lab-scale,Flocculent sludge,,520322,10.1016/j.jece.2021.107028,S2,0
+SRR14597170,SRR14597170,Artificial,Lab-scale,Flocculent sludge,,277739,10.1016/j.jece.2021.107028,S2,0
+SRR14800111,SRR14800111,Artificial,Lab-scale,Granular sludge,,106748,NA,S2,0
+SRR14923912,SRR14923912,Artificial,Lab-scale,Biofilm,,40501,10.1016/j.jclepro.2021.128999,S2,0
+SRR14923913,SRR14923913,Artificial,Lab-scale,Biofilm,,40884,10.1016/j.jclepro.2021.128999,S2,0
+SRR14923914,SRR14923914,Artificial,Lab-scale,Biofilm,,40871,10.1016/j.jclepro.2021.128999,S2,0
+SRR14923915,SRR14923915,Artificial,Lab-scale,Biofilm,,40499,10.1016/j.jclepro.2021.128999,S2,0
+SRR14923916,SRR14923916,Artificial,Lab-scale,Flocculent sludge,,40538,10.1016/j.jclepro.2021.128999,S2,0
+SRR14923917,SRR14923917,Artificial,Lab-scale,Flocculent sludge,,40904,10.1016/j.jclepro.2021.128999,S2,0
+SRR14923918,SRR14923918,Artificial,Lab-scale,Flocculent sludge,,40578,10.1016/j.jclepro.2021.128999,S2,0
+SRR14923919,SRR14923919,Artificial,Lab-scale,Flocculent sludge,,40825,10.1016/j.jclepro.2021.128999,S2,0
+SRR14923920,SRR14923920,Artificial,Lab-scale,Biofilm,,40069,10.1016/j.jclepro.2021.128999,S2,0
+SRR14923921,SRR14923921,Artificial,Lab-scale,Flocculent sludge,,41101,10.1016/j.jclepro.2021.128999,S2,0
+SRR14923922,SRR14923922,Artificial,Lab-scale,Flocculent sludge,,41314,10.1016/j.jclepro.2021.128999,S2,0
+SRR15327684,SRR15327684,Artificial,Lab-scale,Granular sludge,,60462,10.1016/j.biortech.2022.128025,S2,0
+SRR15526041,SRR15526041,Artificial,Lab-scale,Granular sludge,,55208,10.1016/j.biortech.2023.128645,S2,0
+SRR15526042,SRR15526042,Artificial,Lab-scale,Granular sludge,,72146,10.1016/j.biortech.2023.128645,S2,0
+SRR15526048,SRR15526048,Artificial,Lab-scale,Granular sludge,,72669,10.1016/j.biortech.2023.128645,S2,0
+SRR15526049,SRR15526049,Artificial,Lab-scale,Granular sludge,,88473,10.1016/j.biortech.2023.128645,S2,0
+SRR15675260,SRR15675260,Artificial,Pilot or full scale,Planktonic cells,,62086,10.1021/acs.est.2c08116,S2,0
+SRR15675263,SRR15675263,Artificial,Pilot or full scale,Biofilm,,44296,10.1021/acs.est.2c08116,S2,0
+SRR15675284,SRR15675284,Artificial,Pilot or full scale,Planktonic cells,,35141,10.1021/acs.est.2c08116,S2,0
+SRR15675291,SRR15675291,Artificial,Pilot or full scale,Planktonic cells,,41266,10.1021/acs.est.2c08116,S2,0
+SRR15675308,SRR15675308,Artificial,Pilot or full scale,Planktonic cells,,50454,10.1021/acs.est.2c08116,S2,0
+SRR15675372,SRR15675372,Artificial,Pilot or full scale,Planktonic cells,,48526,10.1021/acs.est.2c08116,S2,0
+SRR15675384,SRR15675384,Artificial,Pilot or full scale,Planktonic cells,,75226,10.1021/acs.est.2c08116,S2,0
+SRR15675432,SRR15675432,Artificial,Pilot or full scale,Planktonic cells,,62305,10.1021/acs.est.2c08116,S2,0
+SRR15675435,SRR15675435,Artificial,Pilot or full scale,Biofilm,,95338,10.1021/acs.est.2c08116,S2,0
+SRR15675445,SRR15675445,Artificial,Pilot or full scale,Biofilm,,56592,10.1021/acs.est.2c08116,S2,0
+SRR15675453,SRR15675453,Artificial,Pilot or full scale,Biofilm,,50025,10.1021/acs.est.2c08116,S2,0
+SRR15675586,SRR15675586,Artificial,Pilot or full scale,Planktonic cells,,45543,10.1021/acs.est.2c08116,S2,0
+SRR15675643,SRR15675643,Artificial,Pilot or full scale,Planktonic cells,,54943,10.1021/acs.est.2c08116,S2,0
+SRR15675652,SRR15675652,Artificial,Pilot or full scale,Planktonic cells,,64156,10.1021/acs.est.2c08116,S2,0
+SRR15675717,SRR15675717,Artificial,Pilot or full scale,Biofilm,,28875,10.1021/acs.est.2c08116,S2,0
+SRR15675728,SRR15675728,Artificial,Pilot or full scale,Biofilm,,42334,10.1021/acs.est.2c08116,S2,0
+SRR15675733,SRR15675733,Artificial,Pilot or full scale,Biofilm,,39957,10.1021/acs.est.2c08116,S2,0
+SRR15675740,SRR15675740,Artificial,Pilot or full scale,Planktonic cells,,64733,10.1021/acs.est.2c08116,S2,0
+SRR15675748,SRR15675748,Artificial,Pilot or full scale,Biofilm,,39774,10.1021/acs.est.2c08116,S2,0
+SRR15690541,SRR15690541,Artificial,Lab-scale,Granular sludge,,41004,NA,S2,0
+SRR15690543,SRR15690543,Artificial,Lab-scale,Granular sludge,,39116,NA,S2,0
+SRR15690557,SRR15690557,Artificial,Lab-scale,Granular sludge,,46002,NA,S2,0
+SRR15690558,SRR15690558,Artificial,Lab-scale,Granular sludge,,51723,NA,S2,0
+SRR15690559,SRR15690559,Artificial,Lab-scale,Granular sludge,,48257,NA,S2,0
+SRR15690560,SRR15690560,Artificial,Lab-scale,Granular sludge,,37775,NA,S2,0
+SRR15690563,SRR15690563,Artificial,Lab-scale,Granular sludge,,43570,NA,S2,0
+SRR15690564,SRR15690564,Artificial,Lab-scale,Granular sludge,,45782,NA,S2,0
+SRR15690565,SRR15690565,Artificial,Lab-scale,Granular sludge,,42335,NA,S2,0
+SRR15690567,SRR15690567,Artificial,Lab-scale,Granular sludge,,33554,NA,S2,0
+SRR16883242,SRR16883242,Artificial,Lab-scale,Planktonic cells,,90758,10.1016/j.watres.2022.119377,S2,0
+SRR16883243,SRR16883243,Artificial,Lab-scale,Planktonic cells,,79366,10.1016/j.watres.2022.119377,S2,0
+SRR16883244,SRR16883244,Artificial,Lab-scale,Planktonic cells,,78318,10.1016/j.watres.2022.119377,S2,0
+SRR17036378,SRR17036378,Artificial,Lab-scale,Granular sludge,,68536,NA,S2,0
+SRR17036379,SRR17036379,Artificial,Lab-scale,Granular sludge,,69268,NA,S2,0
+SRR17036439,SRR17036439,Artificial,Lab-scale,Granular sludge,,64546,NA,S2,0
+SRR17036441,SRR17036441,Artificial,Lab-scale,Granular sludge,,62118,NA,S2,0
+SRR17036443,SRR17036443,Artificial,Lab-scale,Granular sludge,,61717,NA,S2,0
+SRR17036444,SRR17036444,Artificial,Lab-scale,Granular sludge,,64306,NA,S2,0
+SRR17036445,SRR17036445,Artificial,Lab-scale,Granular sludge,,63807,NA,S2,0
+SRR17036448,SRR17036448,Artificial,Lab-scale,Granular sludge,,60080,NA,S2,0
+SRR17036449,SRR17036449,Artificial,Lab-scale,Granular sludge,,64239,NA,S2,0
+SRR17036450,SRR17036450,Artificial,Lab-scale,Granular sludge,,62575,NA,S2,0
+SRR17036451,SRR17036451,Artificial,Lab-scale,Granular sludge,,63980,NA,S2,0
+SRR17036453,SRR17036453,Artificial,Lab-scale,Granular sludge,,62745,NA,S2,0
+SRR17036454,SRR17036454,Artificial,Lab-scale,Granular sludge,,63191,NA,S2,0
+SRR17036455,SRR17036455,Artificial,Lab-scale,Granular sludge,,63452,NA,S2,0
+SRR17036457,SRR17036457,Artificial,Lab-scale,Granular sludge,,61495,NA,S2,0
+SRR17036461,SRR17036461,Artificial,Lab-scale,Granular sludge,,65673,NA,S2,0
+SRR17036462,SRR17036462,Artificial,Lab-scale,Granular sludge,,64454,NA,S2,0
+SRR17036470,SRR17036470,Artificial,Pilot or full scale,Flocculent sludge,,48081,NA,S2,0
+SRR17036475,SRR17036475,Artificial,Lab-scale,Granular sludge,,61745,NA,S2,0
+SRR17036476,SRR17036476,Artificial,Pilot or full scale,Flocculent sludge,,63505,NA,S2,0
+SRR17036486,SRR17036486,Artificial,Lab-scale,Granular sludge,,63232,NA,S2,0
+SRR17036488,SRR17036488,Artificial,Pilot or full scale,Flocculent sludge,,61828,NA,S2,0
+SRR17036500,SRR17036500,Artificial,Pilot or full scale,Flocculent sludge,,67950,NA,S2,0
+SRR17036512,SRR17036512,Artificial,Pilot or full scale,Flocculent sludge,,66822,NA,S2,0
+SRR17036524,SRR17036524,Artificial,Pilot or full scale,Flocculent sludge,,63643,NA,S2,0
+SRR17036537,SRR17036537,Artificial,Pilot or full scale,Flocculent sludge,,65240,NA,S2,0
+SRR17036540,SRR17036540,Artificial,Pilot or full scale,Flocculent sludge,,58855,NA,S2,0
+SRR17036547,SRR17036547,Artificial,Pilot or full scale,Flocculent sludge,,44296,NA,S2,0
+SRR17036548,SRR17036548,Artificial,Pilot or full scale,Flocculent sludge,,67364,NA,S2,0
+SRR17036553,SRR17036553,Artificial,Pilot or full scale,Flocculent sludge,,55349,NA,S2,0
+SRR17036557,SRR17036557,Artificial,Pilot or full scale,Flocculent sludge,,64064,NA,S2,0
+SRR17036558,SRR17036558,Artificial,Pilot or full scale,Flocculent sludge,,67511,NA,S2,0
+SRR17036559,SRR17036559,Artificial,Pilot or full scale,Flocculent sludge,,67919,NA,S2,0
+SRR17036560,SRR17036560,Artificial,Pilot or full scale,Flocculent sludge,,65435,NA,S2,0
+SRR17036561,SRR17036561,Artificial,Pilot or full scale,Flocculent sludge,,64397,NA,S2,0
+SRR17036562,SRR17036562,Artificial,Pilot or full scale,Flocculent sludge,,63892,NA,S2,0
+SRR17036564,SRR17036564,Artificial,Pilot or full scale,Flocculent sludge,,63863,NA,S2,0
+SRR17036565,SRR17036565,Artificial,Pilot or full scale,Flocculent sludge,,66152,NA,S2,0
+SRR17036566,SRR17036566,Artificial,Pilot or full scale,Flocculent sludge,,63584,NA,S2,0
+SRR17036567,SRR17036567,Artificial,Pilot or full scale,Flocculent sludge,,68723,NA,S2,0
+SRR17036568,SRR17036568,Artificial,Pilot or full scale,Flocculent sludge,,67459,NA,S2,0
+SRR17036569,SRR17036569,Artificial,Pilot or full scale,Flocculent sludge,,69211,NA,S2,0
+SRR17036570,SRR17036570,Artificial,Pilot or full scale,Flocculent sludge,,68067,NA,S2,0
+SRR17036576,SRR17036576,Artificial,Lab-scale,Granular sludge,,64642,NA,S2,0
+SRR17461309,SRR17461309,Artificial,Lab-scale,Granular sludge,,38078,NA,S2,0
+SRR17461315,SRR17461315,Artificial,Lab-scale,Granular sludge,,32317,NA,S2,0
+SRR17463291,SRR17463291,Artificial,Lab-scale,Granular sludge,,283988,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463292,SRR17463292,Artificial,Lab-scale,Granular sludge,,276264,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463293,SRR17463293,Artificial,Lab-scale,Granular sludge,,223226,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463294,SRR17463294,Artificial,Lab-scale,Granular sludge,,217193,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463295,SRR17463295,Artificial,Lab-scale,Granular sludge,,211828,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463296,SRR17463296,Artificial,Lab-scale,Granular sludge,,176312,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463297,SRR17463297,Artificial,Lab-scale,Granular sludge,,209274,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463298,SRR17463298,Artificial,Lab-scale,Granular sludge,,196020,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463299,SRR17463299,Artificial,Lab-scale,Granular sludge,,160433,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463300,SRR17463300,Artificial,Lab-scale,Granular sludge,,193475,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463301,SRR17463301,Artificial,Lab-scale,Granular sludge,,87043,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463302,SRR17463302,Artificial,Lab-scale,Granular sludge,,193211,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463303,SRR17463303,Artificial,Lab-scale,Granular sludge,,282129,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463304,SRR17463304,Artificial,Lab-scale,Granular sludge,,274990,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463305,SRR17463305,Artificial,Lab-scale,Granular sludge,,101213,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463306,SRR17463306,Artificial,Lab-scale,Granular sludge,,151017,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463307,SRR17463307,Artificial,Lab-scale,Granular sludge,,215967,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463308,SRR17463308,Artificial,Lab-scale,Granular sludge,,94779,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463309,SRR17463309,Artificial,Lab-scale,Granular sludge,,77383,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463310,SRR17463310,Artificial,Lab-scale,Granular sludge,,211742,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463311,SRR17463311,Artificial,Lab-scale,Granular sludge,,180178,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463312,SRR17463312,Artificial,Lab-scale,Granular sludge,,157537,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463313,SRR17463313,Artificial,Lab-scale,Granular sludge,,65105,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463314,SRR17463314,Artificial,Lab-scale,Granular sludge,,209125,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463315,SRR17463315,Artificial,Lab-scale,Granular sludge,,297794,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463316,SRR17463316,Artificial,Lab-scale,Granular sludge,,259872,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463317,SRR17463317,Artificial,Lab-scale,Granular sludge,,191082,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463318,SRR17463318,Artificial,Lab-scale,Granular sludge,,249525,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463319,SRR17463319,Artificial,Lab-scale,Granular sludge,,211183,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17463320,SRR17463320,Artificial,Lab-scale,Granular sludge,,307238,10.1016/j.chemosphere.2024.141231,S2,0
+SRR17567865,SRR17567865,Artificial,Lab-scale,Granular sludge,,105266,NA,S2,0
+SRR17567866,SRR17567866,Artificial,Lab-scale,Granular sludge,,85451,NA,S2,0
+SRR17567867,SRR17567867,Artificial,Lab-scale,Granular sludge,,110225,NA,S2,0
+SRR17567868,SRR17567868,Artificial,Lab-scale,Granular sludge,,23942,NA,S2,0
+SRR17567869,SRR17567869,Artificial,Lab-scale,Granular sludge,,25325,NA,S2,0
+SRR17567870,SRR17567870,Artificial,Lab-scale,Granular sludge,,32958,NA,S2,0
+SRR17567871,SRR17567871,Artificial,Lab-scale,Granular sludge,,41714,NA,S2,0
+SRR17567872,SRR17567872,Artificial,Lab-scale,Granular sludge,,61592,NA,S2,0
+SRR17567873,SRR17567873,Artificial,Lab-scale,Granular sludge,,106071,NA,S2,0
+SRR17758615,SRR17758615,Artificial,Lab-scale,Flocculent sludge,,55827,NA,S2,0
+SRR17758616,SRR17758616,Artificial,Lab-scale,Flocculent sludge,,61303,NA,S2,0
+SRR17758620,SRR17758620,Artificial,Lab-scale,Granular sludge,,56876,NA,S2,0
+SRR17758621,SRR17758621,Artificial,Lab-scale,Granular sludge,,52752,NA,S2,0
+SRR17758622,SRR17758622,Artificial,Lab-scale,Granular sludge,,45884,NA,S2,0
+SRR17758626,SRR17758626,Artificial,Lab-scale,Granular sludge,,60748,NA,S2,0
+SRR17758627,SRR17758627,Artificial,Lab-scale,Granular sludge,,60372,NA,S2,0
+SRR18470434,SRR18470434,Artificial,Lab-scale,Granular sludge,,45987,10.1016/j.biortech.2023.129494,S2,0
+SRR18470436,SRR18470436,Artificial,Lab-scale,Granular sludge,,57675,10.1016/j.biortech.2023.129494,S2,0
+SRR18474204,SRR18474204,Artificial,Lab-scale,Granular sludge,,118238,NA,S2,0
+SRR18474205,SRR18474205,Artificial,Lab-scale,Granular sludge,,120597,NA,S2,0
+SRR18474206,SRR18474206,Artificial,Lab-scale,Granular sludge,,122078,NA,S2,0
+SRR18677377,SRR18677377,Artificial,Lab-scale,Biofilm,,46197,10.1016/j.watres.2023.119753,S2,0
+SRR18677378,SRR18677378,Artificial,Lab-scale,Biofilm,,48299,10.1016/j.watres.2023.119753,S2,0
+SRR18677379,SRR18677379,Artificial,Lab-scale,Granular sludge,,54129,10.1016/j.watres.2023.119753,S2,0
+SRR18677380,SRR18677380,Artificial,Lab-scale,Granular sludge,,61229,10.1016/j.watres.2023.119753,S2,0
+SRR18709053,SRR18709053,Artificial,Lab-scale,Biofilm,,48654,NA,S2,0
+SRR18711184,SRR18711184,Artificial,Lab-scale,Flocculent sludge,,30838,10.1016/j.biortech.2022.128025,S2,0
+SRR18774477,SRR18774477,Natural,Non-saline,Non-saline sediment,,115020,10.1111/1462-2920.16173,S2,0
+SRR18774487,SRR18774487,Natural,Non-saline,Non-saline sediment,,83239,10.1111/1462-2920.16173,S2,0
+SRR18774488,SRR18774488,Natural,Non-saline,Non-saline sediment,,55472,10.1111/1462-2920.16173,S2,0
+SRR18774499,SRR18774499,Natural,Non-saline,Non-saline sediment,,111545,10.1111/1462-2920.16173,S2,0
+SRR19151145,SRR19151145,Artificial,Lab-scale,Flocculent sludge,,124244,NA,S2,0
+SRR19151147,SRR19151147,Artificial,Lab-scale,Biofilm,,113889,NA,S2,0
+SRR19151148,SRR19151148,Artificial,Lab-scale,Biofilm,,112213,NA,S2,0
+SRR19151149,SRR19151149,Artificial,Lab-scale,Biofilm,,121986,NA,S2,0
+SRR19151150,SRR19151150,Artificial,Lab-scale,Flocculent sludge,,117547,NA,S2,0
+SRR19261770,SRR19261770,Artificial,Lab-scale,Granular sludge,,77815,NA,S2,0
+SRR19261771,SRR19261771,Artificial,Lab-scale,Granular sludge,,69325,NA,S2,0
+SRR19328882,SRR19328882,Artificial,Lab-scale,Granular sludge,,58040,10.3389/fmicb.2022.918634,S2,0
+SRR19582238,SRR19582238,Artificial,Lab-scale,Granular sludge,,182931,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582239,SRR19582239,Artificial,Lab-scale,Granular sludge,,156629,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582240,SRR19582240,Artificial,Lab-scale,Granular sludge,,162724,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582241,SRR19582241,Artificial,Lab-scale,Biofilm,,200656,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582242,SRR19582242,Artificial,Lab-scale,Biofilm,,184217,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582243,SRR19582243,Artificial,Lab-scale,Biofilm,,165469,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582244,SRR19582244,Artificial,Lab-scale,Granular sludge,,183626,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582245,SRR19582245,Artificial,Lab-scale,Granular sludge,,186567,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582246,SRR19582246,Artificial,Lab-scale,Biofilm,,168225,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582247,SRR19582247,Artificial,Lab-scale,Biofilm,,162737,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582248,SRR19582248,Artificial,Lab-scale,Biofilm,,161422,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582249,SRR19582249,Artificial,Lab-scale,Granular sludge,,195940,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19582250,SRR19582250,Artificial,Lab-scale,Granular sludge,,193503,10.1016/j.jhazmat.2023.130754,S2,0
+SRR19697429,SRR19697429,Artificial,Lab-scale,Biofilm,,59311,10.1016/j.watres.2022.118889,S2,0
+SRR19702081,SRR19702081,Artificial,Lab-scale,Biofilm,,64023,NA,S2,0
+SRR19702082,SRR19702082,Artificial,Lab-scale,Biofilm,,56376,NA,S2,0
+SRR19702083,SRR19702083,Artificial,Lab-scale,Flocculent sludge,,56404,NA,S2,0
+SRR20072262,SRR20072262,Artificial,Lab-scale,Granular sludge,,41345,NA,S2,0
+SRR20072263,SRR20072263,Artificial,Lab-scale,Granular sludge,,32114,NA,S2,0
+SRR20072264,SRR20072264,Artificial,Lab-scale,Granular sludge,,35729,NA,S2,0
+SRR20072268,SRR20072268,Artificial,Lab-scale,Granular sludge,,30523,NA,S2,0
+SRR20072269,SRR20072269,Artificial,Lab-scale,Granular sludge,,27794,NA,S2,0
+SRR20072271,SRR20072271,Artificial,Lab-scale,Granular sludge,,34683,NA,S2,0
+SRR20072272,SRR20072272,Artificial,Lab-scale,Granular sludge,,34378,NA,S2,0
+SRR20114949,SRR20114949,Artificial,Lab-scale,Granular sludge,,52229,10.1007/s42773-023-00206-0,S2,0
+SRR20114950,SRR20114950,Artificial,Lab-scale,Granular sludge,,46259,10.1007/s42773-023-00206-0,S2,0
+SRR20323887,SRR20323887,Artificial,Lab-scale,Biofilm,,65930,NA,S2,0
+SRR20323888,SRR20323888,Artificial,Lab-scale,Biofilm,,74081,NA,S2,0
+SRR20323889,SRR20323889,Artificial,Lab-scale,Biofilm,,76793,NA,S2,0
+SRR20323890,SRR20323890,Artificial,Lab-scale,Biofilm,,78644,NA,S2,0
+SRR20323892,SRR20323892,Artificial,Lab-scale,Biofilm,,75600,NA,S2,0
+SRR20323894,SRR20323894,Artificial,Lab-scale,Biofilm,,81576,NA,S2,0
+SRR20323895,SRR20323895,Artificial,Lab-scale,Biofilm,,87015,NA,S2,0
+SRR21065322,SRR21065322,Artificial,Lab-scale,Biofilm,,114778,10.1016/j.jenvman.2022.116316,S2,0
+SRR21778829,SRR21778829,Artificial,Lab-scale,Granular sludge,,25936,10.1016/j.aquaeng.2022.102303,S2,0
+SRR22123808,SRR22123808,Artificial,Lab-scale,Granular sludge,,48367,NA,S2,0
+SRR22964714,SRR22964714,Artificial,Lab-scale,Biofilm,,84776,10.1016/j.biortech.2023.129274,S2,0
+SRR22964718,SRR22964718,Artificial,Lab-scale,Biofilm,,82097,10.1016/j.biortech.2023.129274,S2,0
+SRR23908886,SRR23908886,Artificial,Lab-scale,Planktonic cells,,53468,10.1016/j.jece.2023.111232,S2,0
+SRR23908890,SRR23908890,Artificial,Lab-scale,Planktonic cells,,56629,10.1016/j.jece.2023.111232,S2,0
+SRR23908893,SRR23908893,Artificial,Lab-scale,Planktonic cells,,38196,10.1016/j.jece.2023.111232,S2,0
+SRR23908896,SRR23908896,Artificial,Lab-scale,Planktonic cells,,43557,10.1016/j.jece.2023.111232,S2,0
+SRR24298229,SRR24298229,Artificial,Lab-scale,Granular sludge,,56868,10.1016/j.cej.2023.143449,S2,0
+SRR24298230,SRR24298230,Artificial,Lab-scale,Granular sludge,,56623,10.1016/j.cej.2023.143449,S2,0
+SRR24298231,SRR24298231,Artificial,Lab-scale,Granular sludge,,55965,10.1016/j.cej.2023.143449,S2,0
+SRR24298232,SRR24298232,Artificial,Lab-scale,Granular sludge,,55298,10.1016/j.cej.2023.143449,S2,0
+SRR24907589,SRR24907589,Artificial,Lab-scale,Flocculent sludge,,189758,10.1016/j.biortech.2023.129730,S2,0
+SRR24907590,SRR24907590,Artificial,Lab-scale,Flocculent sludge,,177594,10.1016/j.biortech.2023.129730,S2,0
+SRR24966265,SRR24966265,Artificial,Lab-scale,Biofilm,,38646,NA,S2,0
+SRR25551433,SRR25551433,Artificial,Lab-scale,Biofilm,,44906,10.11606/T.18.2023.tde-18102023-163843,S2,0
+SRR25551434,SRR25551434,Artificial,Lab-scale,Biofilm,,34164,10.11606/T.18.2023.tde-18102023-163843,S2,0
+SRR25551435,SRR25551435,Artificial,Lab-scale,Biofilm,,31153,10.11606/T.18.2023.tde-18102023-163843,S2,0
+SRR25551436,SRR25551436,Artificial,Lab-scale,Biofilm,,30780,10.11606/T.18.2023.tde-18102023-163843,S2,0
+SRR25551437,SRR25551437,Artificial,Lab-scale,Biofilm,,33047,10.11606/T.18.2023.tde-18102023-163843,S2,0
+SRR25551438,SRR25551438,Artificial,Lab-scale,Biofilm,,42789,10.11606/T.18.2023.tde-18102023-163843,S2,0
+SRR25865535,SRR25865535,Artificial,Lab-scale,Flocculent sludge,,47308,10.1016/j.cej.2024.149634,S2,0
+SRR25934515,SRR25934515,Artificial,Lab-scale,Biofilm,,76218,NA,S2,0
+SRR26124894,SRR26124894,Artificial,Lab-scale,Granular sludge,,85129,10.1016/j.biortech.2023.129766,S2,0
+SRR26124895,SRR26124895,Artificial,Lab-scale,Granular sludge,,119113,10.1016/j.biortech.2023.129766,S2,0
+SRR26124896,SRR26124896,Artificial,Lab-scale,Granular sludge,,110157,10.1016/j.biortech.2023.129766,S2,0
+SRR26124897,SRR26124897,Artificial,Lab-scale,Granular sludge,,135391,10.1016/j.biortech.2023.129766,S2,0
+SRR26459032,SRR26459032,Artificial,Lab-scale,Biofilm,,111150,NA,S2,0
+SRR26459033,SRR26459033,Artificial,Lab-scale,Biofilm,,64088,NA,S2,0
+SRR26459034,SRR26459034,Artificial,Lab-scale,Biofilm,,76887,NA,S2,0
+SRR26459035,SRR26459035,Artificial,Lab-scale,Biofilm,,75947,NA,S2,0
+SRR26627804,SRR26627804,Artificial,Lab-scale,Granular sludge,,54291,10.1016/j.jwpe.2024.105456,S2,0
+SRR26627855,SRR26627855,Artificial,Lab-scale,Granular sludge,,48155,10.1016/j.jwpe.2024.105456,S2,0
+SRR26627856,SRR26627856,Artificial,Lab-scale,Granular sludge,,51060,10.1016/j.jwpe.2024.105456,S2,0
+SRR26752266,SRR26752266,Artificial,Lab-scale,Biofilm,,58168,NA,S2,0
+SRR26752267,SRR26752267,Artificial,Lab-scale,Biofilm,,69698,NA,S2,0
+SRR26752270,SRR26752270,Artificial,Lab-scale,Biofilm,,56239,NA,S2,0
+SRR26752271,SRR26752271,Artificial,Lab-scale,Biofilm,,68086,NA,S2,0
+SRR26935045,SRR26935045,Artificial,Lab-scale,Biofilm,,71314,NA,S2,0
+SRR26961645,SRR26961645,Artificial,Lab-scale,Granular sludge,,118070,NA,S2,0
+SRR26961646,SRR26961646,Artificial,Lab-scale,Granular sludge,,115940,NA,S2,0
+SRR26961647,SRR26961647,Artificial,Lab-scale,Granular sludge,,116030,NA,S2,0
+SRR26961648,SRR26961648,Artificial,Lab-scale,Granular sludge,,120323,NA,S2,0
+SRR26961649,SRR26961649,Artificial,Lab-scale,Granular sludge,,112545,NA,S2,0
+SRR26961650,SRR26961650,Artificial,Lab-scale,Granular sludge,,112820,NA,S2,0
+SRR26961651,SRR26961651,Artificial,Lab-scale,Granular sludge,,112628,NA,S2,0
+SRR26961652,SRR26961652,Artificial,Lab-scale,Granular sludge,,119699,NA,S2,0
+SRR27183667,SRR27183667,Artificial,Lab-scale,Flocculent sludge,,149526,10.1021/acsestengg.4c00058,S2,0
+SRR27183668,SRR27183668,Artificial,Lab-scale,Flocculent sludge,,153117,10.1021/acsestengg.4c00058,S2,0
+SRR27183669,SRR27183669,Artificial,Lab-scale,Flocculent sludge,,152362,10.1021/acsestengg.4c00058,S2,0
+SRR27183675,SRR27183675,Artificial,Lab-scale,Biofilm,,149889,10.1021/acsestengg.4c00058,S2,0
+SRR27183676,SRR27183676,Artificial,Lab-scale,Flocculent sludge,,157416,10.1021/acsestengg.4c00058,S2,0
+SRR27183677,SRR27183677,Artificial,Lab-scale,Biofilm,,153080,10.1021/acsestengg.4c00058,S2,0
+SRR27183679,SRR27183679,Artificial,Lab-scale,Biofilm,,153991,10.1021/acsestengg.4c00058,S2,0
+SRR27183680,SRR27183680,Artificial,Lab-scale,Biofilm,,160981,10.1021/acsestengg.4c00058,S2,0
+SRR27183681,SRR27183681,Artificial,Lab-scale,Biofilm,,150487,10.1021/acsestengg.4c00058,S2,0
+SRR27183685,SRR27183685,Artificial,Lab-scale,Biofilm,,149701,10.1021/acsestengg.4c00058,S2,0
+SRR27183686,SRR27183686,Artificial,Lab-scale,Flocculent sludge,,162767,10.1021/acsestengg.4c00058,S2,0
+SRR27183687,SRR27183687,Artificial,Lab-scale,Biofilm,,155759,10.1021/acsestengg.4c00058,S2,0
+SRR27285146,SRR27285146,Artificial,Lab-scale,Granular sludge,,216593,10.1016/j.biortech.2023.130280,S2,0
+SRR27285147,SRR27285147,Artificial,Lab-scale,Granular sludge,,178793,10.1016/j.biortech.2023.130280,S2,0
+SRR27285149,SRR27285149,Artificial,Lab-scale,Granular sludge,,69826,10.1016/j.biortech.2023.130280,S2,0
+SRR27467915,SRR27467915,Artificial,Lab-scale,Biofilm,,97055,NA,S2,0
+SRR27558678,SRR27558678,Artificial,Lab-scale,Granular sludge,,56939,10.1016/j.scitotenv.2024.174121,S2,0
+SRR27558680,SRR27558680,Artificial,Lab-scale,Granular sludge,,54522,10.1016/j.scitotenv.2024.174121,S2,0
+SRR28129780,SRR28129780,Artificial,Lab-scale,Flocculent sludge,,66955,NA,S2,0
+SRR28129783,SRR28129783,Artificial,Lab-scale,Flocculent sludge,,65128,NA,S2,0
+SRR28129784,SRR28129784,Artificial,Lab-scale,Granular sludge,,72883,NA,S2,0
+SRR28129785,SRR28129785,Artificial,Lab-scale,Granular sludge,,73496,NA,S2,0
+SRR28129786,SRR28129786,Artificial,Lab-scale,Granular sludge,,73307,NA,S2,0
+SRR28415080,SRR28415080,Artificial,Lab-scale,Granular sludge,,53411,NA,S2,0
+SRR28415081,SRR28415081,Artificial,Lab-scale,Granular sludge,,48626,NA,S2,0
+SRR5802534,SRR5802534,Artificial,Lab-scale,Biofilm,,34164,10.1016/j.biortech.2017.07.124,S2,0
+SRR5802554,SRR5802554,Artificial,Lab-scale,Biofilm,,89124,10.1016/j.biortech.2017.07.124,S2,0
+SRR5802566,SRR5802566,Artificial,Lab-scale,Biofilm,,95304,10.1016/j.biortech.2017.07.124,S2,0
+SRR5807741,SRR5807741,Artificial,Lab-scale,Biofilm,,31529,10.1016/j.biortech.2017.07.124,S2,0
+SRR5913971,SRR5913971,Artificial,Lab-scale,Biofilm,,57007,NA,S2,0
+SRR5913974,SRR5913974,Artificial,Lab-scale,Biofilm,,55167,NA,S2,0
+SRR7132431,SRR7132431,Artificial,Pilot or full scale,Biofilm,,43476,NA,S2,0
+SRR7132432,SRR7132432,Artificial,Pilot or full scale,Biofilm,,52832,NA,S2,0
+SRR7166522,SRR7166522,Artificial,Lab-scale,Biofilm,,61818,10.1016/j.biortech.2018.05.096,S2,0
+SRR7166524,SRR7166524,Artificial,Lab-scale,Biofilm,,61961,10.1016/j.biortech.2018.05.096,S2,0
+SRR7609693,SRR7609693,Artificial,Lab-scale,Granular sludge,,38536,10.1016/j.watres.2020.116802,S2,0
+SRR7609700,SRR7609700,Artificial,Lab-scale,Granular sludge,,32532,10.1016/j.watres.2020.116802,S2,0
+SRR7609701,SRR7609701,Artificial,Lab-scale,Granular sludge,,29844,10.1016/j.watres.2020.116802,S2,0
+SRR7609702,SRR7609702,Artificial,Lab-scale,Granular sludge,,42857,10.1016/j.watres.2020.116802,S2,0
+SRR7609703,SRR7609703,Artificial,Lab-scale,Granular sludge,,40855,10.1016/j.watres.2020.116802,S2,0
+SRR7609704,SRR7609704,Artificial,Lab-scale,Granular sludge,,34217,10.1016/j.watres.2020.116802,S2,0
+SRR7609705,SRR7609705,Artificial,Lab-scale,Granular sludge,,29452,10.1016/j.watres.2020.116802,S2,0
+SRR7609706,SRR7609706,Artificial,Lab-scale,Granular sludge,,40160,10.1016/j.watres.2020.116802,S2,0
+SRR7609707,SRR7609707,Artificial,Lab-scale,Granular sludge,,29313,10.1016/j.watres.2020.116802,S2,0
+SRR7609708,SRR7609708,Artificial,Lab-scale,Granular sludge,,43631,10.1016/j.watres.2020.116802,S2,0
+SRR7609709,SRR7609709,Artificial,Lab-scale,Granular sludge,,41613,10.1016/j.watres.2020.116802,S2,0
+SRR7700818,SRR7700818,Artificial,Lab-scale,Granular sludge,,96363,10.1016/j.watres.2018.11.070,S2,0
+SRR7877414,SRR7877414,Natural,Saline,Saline sediment,,92718,NA,S2,0
+SRR7877416,SRR7877416,Natural,Saline,Saline sediment,,71346,NA,S2,0
+SRR7877418,SRR7877418,Natural,Saline,Saline sediment,,85433,NA,S2,0
+SRR7877420,SRR7877420,Natural,Saline,Saline sediment,,81386,NA,S2,0
+SRR7877421,SRR7877421,Natural,Saline,Saline sediment,,79354,NA,S2,0
+SRR7877483,SRR7877483,Natural,Saline,Saline sediment,,100769,NA,S2,0
+SRR7877506,SRR7877506,Natural,Saline,Saline sediment,,104707,NA,S2,0
+SRR7877508,SRR7877508,Natural,Saline,Saline sediment,,79157,NA,S2,0
+SRR7877514,SRR7877514,Natural,Saline,Saline sediment,,80976,NA,S2,0
+SRR7877531,SRR7877531,Natural,Saline,Saline sediment,,65800,NA,S2,0
+SRR7877535,SRR7877535,Natural,Saline,Saline sediment,,89555,NA,S2,0
+SRR7877554,SRR7877554,Natural,Saline,Saline sediment,,99982,NA,S2,0
+SRR7877573,SRR7877573,Natural,Saline,Saline sediment,,75517,NA,S2,0
+SRR8248140,SRR8248140,Natural,Saline,Saline sediment,,106080,NA,S2,0
+SRR8248152,SRR8248152,Natural,Saline,Saline sediment,,60308,NA,S2,0
+SRR8248185,SRR8248185,Natural,Saline,Saline sediment,,40736,NA,S2,0
+SRR8248186,SRR8248186,Natural,Saline,Saline sediment,,93603,NA,S2,0
+SRR8248187,SRR8248187,Natural,Saline,Saline sediment,,75022,NA,S2,0
+SRR8359316,SRR8359316,Artificial,Lab-scale,Flocculent sludge,,33944,10.1016/j.biortech.2019.03.127,S2,0
+SRR8359317,SRR8359317,Artificial,Lab-scale,Flocculent sludge,,36126,10.1016/j.biortech.2019.03.127,S2,0

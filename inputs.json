@@ -1,0 +1,16 @@
+{
+  "candidate_names.txt": "e41080cfe1425254a2a4d7fb87626ca0e866afa1c25d71b6cce60063e8454583",
+  "evidence.txt": "c5fdd1cbd66c5a51a6ebe3bdb8c2a7ed5c461e72a22b1ed13585b3e2e0935b2c",
+  "input/keren2020_otu_gtdb_taxonomy.csv": "09601da3d55cbe7aed9f6fb992eb61bebfeec5fec743275164ee82f6d0fab4b5",
+  "input/merged_genus_counts_46studies_gtdb.csv": "61ea263536ef2f1743d887ec2612c46db1250604ba978e39745860d1b42b13dc",
+  "input/merged_metadata_46studies_gtdb.csv": "e43d88e8ba671815d63392ca45d8551dd7489e6dd95dd1dc625674592e511109",
+  "input/midas4_v4_gtdb_genus_subset.csv": "05745fdebfbf68904f6e0e174d7a4edfa7ba4ba31167e8847d12d77e98c7183c",
+  "input/midas4_v4_metadata_subset.csv": "14988e09b20de75506160670489fd7e493551e5bf61f6f1eb8036a63c948f305",
+  "input/midas_all.csv": "683adf970b501c35f8618a96ca6a4e58809aa74f85649fdd29eb9508f2ddecd9",
+  "input/midas_counts.csv": "128f7a03eca18b002cb20aadd0a117df23e489406a6acaa8394014368ba4053a",
+  "input/r220_exact_headers.txt": "4bfabb8669bc71d90a4da77c66496d56a3c5b3535f6fadb0aeec6f8eaa9b4f31",
+  "input/r220_more.txt": "95e67751037307279a6b1f570cee5c03f5afa1218f5c7f42bf5f50515d95d5b8",
+  "input/samples_619.csv": "efd76b8434352b799ba2b77931b938b1f191ddbdc0e9f622761b3473446ee89f",
+  "input/zhang_asv.csv": "58784cc5535133f4c1c49836b67642a974a9f21028a97753223baa54124afc45",
+  "references.txt": "061eed61a6e272472e776587c722183450c056dccf743dce9be4b5e61d858bf6"
+}
