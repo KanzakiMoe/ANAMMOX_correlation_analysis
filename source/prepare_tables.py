@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Convert the source formats into the exact 0.6.2 analysis tables."""
+"""Convert the source formats into the 0.6.3 analysis tables."""
 import csv
 import gzip
 import hashlib
@@ -51,19 +51,18 @@ def sheet_rows(archive, name):
 
 
 def inventory(raw, out):
-    prior = set((SRC/"SRP108925_runs.txt").read_text().splitlines())
     with ZipFile(raw/BOOK) as book:
         s1 = list(sheet_rows(book, "Table S1"))[2:]
         s2 = list(sheet_rows(book, "Table S2"))[2:]
-    rows = [[r[0], "", *r[1:5], int(r[5]), "", "S1", ""]
+    rows = [[r[0], "", *r[1:5], int(r[5]), "", "S1"]
             for r in s1 if r[0].startswith("CQAMX-")]
     require(len(rows) == 94 and len(s2) == 525, "Unexpected Wang sheet sizes")
     for run, system, scale, form, count, doi in s2:
-        rows.append([run, run, system, scale, form, "", int(count), doi, "S2", int(run in prior)])
+        rows.append([run, run, system, scale, form, "", int(count), doi, "S2"])
     path = out/"samples_619.csv"
     with path.open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
-        w.writerow("sample_id run_accession system scale_or_salinity sample_type reactor_type clean_reads source_reference supplement_table in_SRP108925".split())
+        w.writerow("sample_id run_accession system scale_or_salinity sample_type reactor_type clean_reads source_reference supplement_table".split())
         w.writerows(rows)
     m = pd.read_csv(path, index_col="sample_id")
     require(m.index.is_unique and len(m) == 619, "Invalid sample inventory")
@@ -111,90 +110,34 @@ def wang(raw, out):
     return w.loc[meta.index], meta
 
 
-def seq_key(sequence):
-    return hashlib.sha256(sequence.upper().encode("ascii")).hexdigest()
 
-
-def zhang(out, counts, archive):
-    """Join exact ASV hashes to the archived taxonomy, never to row positions."""
-    design = pd.read_csv(SRC/"zhang_design.csv", index_col="sample_id")
-    ids = list(design.index)
-    lineages = pd.read_csv(SRC/"zhang_lineages.tsv", sep="\t", keep_default_na=False, index_col="sha256")
-    if counts:
-        raw = pd.read_csv(counts, keep_default_na=False)
-        raw.index = raw.Sequence.map(seq_key)
-        require(raw.index.is_unique and set(raw.index) == set(lineages.index),
-                f"ASV set changed. Found {len(raw)} ASVs, {len(lineages.index.difference(raw.index))} missing, "
-                f"{len(raw.index.difference(lineages.index))} new. Check the R version, inputs and sample order.")
-        raw = raw.loc[lineages.index]
-        if "Genus" in raw:
-            require(raw[lineages.columns].equals(lineages), "Archived ASV lineage mismatch")
-        a = pd.concat([lineages, raw[ids]], axis=1).reset_index(drop=True)
-    else:
-        a = pd.read_csv(archive/"zhang_asv.csv", keep_default_na=False)
-        require(a[list(lineages.columns)].equals(lineages.reset_index(drop=True)), "Zhang lineage mismatch")
-    require(len(a)==5898 and (a[ids].values >= 0).all(), "Unexpected ASV counts")
-    a.to_csv(out/"zhang_asv.csv", index=False, lineterminator="\r\n")
-    genus = a.Genus.replace({"NA":"Unclassified", "":"Unclassified"})
-    g = a.groupby(genus)[ids].sum().T
-    # Preserve the R export's column collation regardless of system locale.
-    order = (SRC/"zhang_genus_order.txt").read_text().splitlines()
-    require(set(order)==set(g.columns), "Zhang genus set differs from the release")
-    design["total_asv_reads"] = a[ids].sum()
-    design["brocadiales_reads"] = a.loc[a.Order=="Brocadiales", ids].sum()
-    design["anammox_percent"] = 100.0 * design.brocadiales_reads / design.total_asv_reads
-    return g[order], design
-
-
-def merge(raw, out, counts, archive):
-    w, m = wang(raw, out)
-    g, z = zhang(out, counts, archive)
-    x = pd.concat([w, g], sort=False).fillna(0)
-    x.index.name = "sample_id"
-    meta = pd.concat([m,z], sort=False)
-    meta[["total_asv_reads","brocadiales_reads"]] = meta[["total_asv_reads","brocadiales_reads"]].astype(float)
-    require(meta.index.is_unique and x.index.equals(meta.index) and x.shape == (347,3574), "Merge failed")
-    for df, name in [(x,"merged_genus_counts"),(meta,"merged_metadata")]:
-        df.to_csv(out/(name+"_46studies_gtdb.csv"), encoding="utf-8-sig", lineterminator="\n")
-
-
-def keren(raw, out):
-    """Retain the deposited FASTA sequences and join historical GTDB assignments."""
-    seqs = {}
-    for line in (raw/"16sp1.fasta").read_text(encoding="utf-8-sig").splitlines():
-        if line.startswith(">"):
-            key = line[1:].strip()
-            require(key not in seqs, "Duplicate OTU ID")
-            seqs[key] = ""
-        elif line.strip():
-            seqs[key] += line.strip().upper()
-    with (SRC/"keren_lineages.tsv").open(encoding="utf8") as f:
-        rows = list(csv.reader(f, delimiter="\t"))
-    require(len(seqs)==137 and set(seqs)=={r[1] for r in rows[1:]}, "OTU names changed")
-    with (out/"keren2020_otu_gtdb_taxonomy.csv").open("w", encoding="utf8", newline="") as f:
-        def emit(cells):
-            f.write(",".join("NA" if t=="NA" else '"'+t.replace('"','""')+'"' for t in cells)+"\r\n")
-        emit(["otu_id","sequence"]+rows[0][2:])
-        for sha,key,*tax in rows[1:]:
-            require(seq_key(seqs[key])==sha, "OTU sequence changed: "+key)
-            emit([key,seqs[key],*tax])
-
-
-def headers(raw, out):
-    exact = set("2-02-FULL-39-32 BRH-c54 REDH01 Ruminococcus_E SCGC-AG-212-J23 SLQV01 UBA5793 WSZJ01 Xenobium".split())
-    related = set("Hyphomicrobium Aquamicrobium Haliangium VAYN01 Agriterribacter Paracoccus".split())
-    other = set("Sinorhizobium Fluviicola Thermomonas Thermomonas_615664".split())
-    a,b,c,d = [],[],[],[]
-    with gzip.open(raw/GTDB,"rt",encoding="utf8") as handle:
-        for line in handle:
-            if not line.startswith(">"):
-                continue
-            line = line.strip()
-            genus = line.split(";")[5]
-            if genus in exact: a.append(line)
-            if genus=="CAADGA01": b.append(line)
-            if genus.split("_")[0] in related: c.append(line)
-            if genus in other: d.append(line)
-    (out/"r220_exact_headers.txt").write_bytes(("\r\n".join(a+b)+"\r\n").encode())
-    (out/"r220_more.txt").write_bytes("\r\n".join(c+d).encode())
-
+def merge(raw,out,classified):
+    """Derive counts and engineering contrasts from study design and sample IDs."""
+    w,m=wang(raw,out)
+    a=pd.read_csv(classified,keep_default_na=False)
+    ids=[s for s in a if s.startswith("Zhang2026_")]
+    require(len(ids)==10 and a.ASV_ID.is_unique and len(a)>0, "Bad Zhang table")
+    require((a[ids].values>=0).all() and (a[ids].sum()>0).all(),"Bad sample counts")
+    a=a[["ASV_ID","Phylum","Class","Order","Family","Genus"]+ids]
+    a.to_csv(out/"zhang_asv.csv",index=False)
+    g=a.groupby(a.Genus.replace({"NA":"Unclassified","":"Unclassified"}))[ids].sum().T
+    z=pd.DataFrame(index=pd.Index(ids,name="sample_id"))
+    # In this study A/B enrichment replicates and the dated A/B samples
+    # are laboratory flocs. The remaining five are full-scale sludge.
+    lab=z.index.str.match(r"^Zhang2026_(?:[AB][0-9]{4}|Haru-[AB])$")
+    require(lab.sum()==5,"Check sample names for the Zhang study")
+    z["system"]="Artificial"
+    z["study_id"]="10.6342/NTU202600468"
+    z["scale_or_salinity"]=np.where(lab,"Lab-scale","Pilot or full scale")
+    z["sample_type"]="Flocculent sludge"
+    z["reactor_type"]=np.where(lab,"Enrichment reactor","WWTP activated sludge")
+    z["cohort_subgroup"]=np.where(lab,"Artificial enrichment","WWTP sludge")
+    z["total_asv_reads"]=a[ids].sum()
+    z["brocadiales_reads"]=a.loc[a.Order=="Brocadiales",ids].sum()
+    z["anammox_percent"]=100*z.brocadiales_reads/z.total_asv_reads
+    x=pd.concat([w,g],sort=False).fillna(0)
+    x.index.name="sample_id"
+    meta=pd.concat([m,z],sort=False)
+    require(meta.index.is_unique and x.index.equals(meta.index) and len(x)==347,"Merge failed")
+    for df,name in [(x,"merged_genus_counts"),(meta,"merged_metadata")]:
+        df.to_csv(out/(name+"_46studies_gtdb.csv"),encoding="utf-8-sig")

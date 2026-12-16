@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""ANAMMOX_correlation_analysis 0.6.2. Study-level association data and transformations."""
+"""ANAMMOX_correlation_analysis 0.6.3. Study-level association data and transformations."""
 import os
 for key in ('OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','OMP_NUM_THREADS'):
     os.environ[key]='1'
@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
-D=ROOT/('reconstructed' if os.environ.get('ANAMMOX_REBUILT')=='1' else 'input')
+D=ROOT/'reconstructed'
 R=ROOT/'results'
 
 Z='10.6342/NTU202600468'

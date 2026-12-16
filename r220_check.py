@@ -5,7 +5,7 @@ def compare():
     v=pd.read_csv(R/'itag_variants.csv')
     t=pd.read_csv(ROOT/'reconstructed/keren2020_otu_gtdb_taxonomy.csv')
     assert (z.sequence.iloc[:137].values==t.sequence.values).all() and (z.sequence.iloc[137:].values==v.sequence.values).all()
-    print('agreement',sum(z.Genus.iloc[:137].fillna('-').values==t.Genus.fillna('-').values))
+    assert z.Genus.iloc[:137].fillna('-').equals(t.Genus.fillna('-'))
     print(z.iloc[:137][z.Genus.iloc[:137].isin(['Agriterribacter','Brocadia','Paracoccus'])][['Genus','genus_boot']])
     z=z.iloc[137:].reset_index(drop=True)
     l=pd.read_csv(R/'itag_libraries.csv').set_index('file')
@@ -16,7 +16,7 @@ def compare():
         den=l.groupby('date').usable.sum()
         print(cutoff,'Brocadia',d.Brocadia.sum(),v.total.sum())
         s=d.div(den,axis=0)
-        for g in (ROOT/'candidate_names.txt').read_text().splitlines():
+        for g in pd.read_csv(R/'candidates.csv').genus:
             if g not in d:continue
             u,w=s[g],s.Brocadia
             rows.append([g,cutoff,int(((z.Genus==g)&(z.genus_boot>=cutoff)).sum()),int(d[g].sum()),int((u>0).sum()),spearmanr(u,w)[0],spearmanr(u.diff()[1:],w.diff()[1:])[0]])

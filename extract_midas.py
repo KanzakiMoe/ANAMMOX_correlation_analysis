@@ -4,7 +4,7 @@ from model import read, D, R, ROOT, np, pd
 from pathlib import Path
 import re,sys
 def extract(base, out=ROOT/'reconstructed'):
-    candidates=set((ROOT/'candidate_names.txt').read_text().splitlines())
+    candidates=set(pd.read_csv(R/'candidates.csv').genus)
     genus={};target=set()
     with open(base/'V4ASV_vs_GTDB_SSU_r89.sintax',encoding='utf8') as f:
         for line in f:

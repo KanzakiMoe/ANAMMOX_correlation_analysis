@@ -1,6 +1,6 @@
-"""0.6.2. Run after the source reconstruction. Keep taxonomy tiers separate."""
+"""0.6.3. Run after the source reconstruction. Keep taxonomy tiers separate."""
 from model import *
-from run import center
+from screen import center
 from assoc import adjust
 from mixed import mixed_fit
 import sys,re,zipfile,gzip,collections,tarfile
@@ -21,7 +21,7 @@ for g in hits.index:
     assert abs(fit['beta']-hits.loc[g,'beta_common_reference'])<1e-6
     vals.append(dict(genus=g,reference_size=len(ref),**fit))
 pd.DataFrame(vals).to_csv(R/'reference_refits.csv',index=False)
-print(pd.DataFrame(vals).iloc[1,:])
+
 families=collections.defaultdict(set)
 with tarfile.open(raw/'amx_dataset.tar.gz') as t:
     for line in t.extractfile('amx_dataset/asv_taxonomy.tsv'):
@@ -53,7 +53,7 @@ for line in z.open('V4ASV_vs_GTDB_SSU_r89.b6'):
     maps.append((i,code,float(p),int(n),next(iter(gs)) if len(gs)==1 else ''))
 tax=tax.join(pd.DataFrame(maps,columns='id accession pct length r220'.split()).set_index('id'),validate='1:1')
 meta=pd.read_csv(ROOT/'reconstructed/midas_all.csv',index_col=0)
-c=pd.read_csv(z.open('V4ASV.tab'),sep='\t',index_col=0,dtype=str).astype('int32')
+c=pd.read_csv(z.open('V4ASV.tab'),sep='\t',index_col=0,dtype={'#OTU ID':str}).astype('int32')
 tax=tax.loc[c.index]
 tax.to_csv(R/'midas_annotation_audit.csv')
 assert (c.sum()==meta.total_asv_reads).all()
@@ -64,7 +64,7 @@ print('MiDAS',len(c),len(meta),meta.WWTP_id.nunique())
 def root(s):return s.split('_')[0]
 rows=[]
 for g in hits.index:
-    f,=families[g]
+    f=next(iter(families[g])) if len(families[g])==1 else '<ambiguous>'
     masks={'relaxed':(tax.genus==g)&(tax.gc>=.30),'genus':(tax.genus==g)&(tax.gc>=.5),'strict':(tax.genus==g)&(tax.gc>=.8),
         'accession':(tax.genus==g)&(tax.gc>=.5)&(tax.r220==g)&(tax.pct>=99)&(tax.length>=240),
         'name_cluster':tax.genus.map(root).eq(root(g))&(tax.gc>=.5),
@@ -72,7 +72,7 @@ for g in hits.index:
     for method,choose in masks.items():
         label={'name_cluster':root(g),'family_cluster':root(f)}.get(method,g)
         v=meta.assign(counts=c[choose].sum())
-        for selection,s in [('all',v),('deepest',v.sort_values('total_asv_reads',ascending=False,kind='stable').drop_duplicates('WWTP_id'))]:
+        for selection,s in [('all',v),('deepest',v.sort_values(['total_asv_reads','sample_id'],ascending=[False,True]).drop_duplicates('WWTP_id'))]:
             y=s.groupby('WWTP_id')[['counts','total_asv_reads','brocadiales_reads']].sum()
             xx=y.counts/y.total_asv_reads
             yy=y.brocadiales_reads/y.total_asv_reads
@@ -92,6 +92,6 @@ a=t.pivot(index='genus',columns='tier',values='rho')
 print(a.round(3).to_string())
 print(t[t.tier=='genus'][['genus','raw_label_asv','mapped_asv','plants','rho','p','q']].round(4).to_string(index=False))
 a.to_csv(R/'midas_comparison.csv')
-print('common examples',common)
+
 print('families',t[t.tier=='family_cluster'].drop_duplicates('test_label').dropna(subset=['rho'])[['test_label','plants','rho','q']])
 

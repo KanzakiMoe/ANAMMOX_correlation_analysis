@@ -1,0 +1,7 @@
+args <- commandArgs(TRUE)
+suppressPackageStartupMessages(library(dada2))
+a <- read.csv("work/zhang/zhang_counts_by_sequence.csv",check.names=FALSE)
+set.seed(42)
+z <- assignTaxonomy(a$Sequence,args[1],minBoot=50,tryRC=TRUE,multithread=as.integer(args[2]),verbose=TRUE)
+stopifnot(identical(unname(rownames(z)),a$Sequence))
+write.csv(data.frame(ASV_ID=paste0("ASV_",seq_len(nrow(a))),z,a[,-1],check.names=FALSE),"work/zhang/classified.csv",row.names=FALSE)

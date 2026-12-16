@@ -1,18 +1,18 @@
 cff-version: 1.2.0
-message: "Please cite Zhang (2026) for ANAMMOX_correlation_analysis and the Zhang sequencing data."
+message: "When using the ten Zhang HiFi datasets, cite Zhang (2026), doi:10.6342/NTU202600468."
 title: "ANAMMOX_correlation_analysis"
 type: software
 authors:
   - family-names: Zhang
     given-names: Zhiyang
-version: "0.6.1"
-date-released: "2026-12-15"
+version: "0.6.3"
+date-released: "2026-12-16"
 license: MIT
 abstract: >-
   Python implementation of a two-sided genus-level association screen,
   random-effects synthesis, sensitivity analyses and nonlinear residual
-  plots. The software license applies to original code. Input data have
-  separate terms described in DATA_SOURCES.md.
+  plots. The software license applies to original code. For the ten bundled
+  FASTQ files, cite the preferred thesis reference below.
 keywords:
   - anammox
   - 16S rRNA

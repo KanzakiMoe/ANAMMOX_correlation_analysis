@@ -20,7 +20,15 @@ def catalog(book):
         return records
 def main(root):
     files=catalog(root/'iTag_catalogue_anammox_bioreactor.xlsx')
-    tax=pd.read_csv(base/'reconstructed/keren2020_otu_gtdb_taxonomy.csv',keep_default_na=False)
+    seq={}
+    for line in (root/'16sp1.fasta').read_text(encoding='utf-8-sig').splitlines():
+        if line.startswith('>'):
+            key=line[1:].strip()
+            assert key not in seq
+            seq[key]=''
+        elif line.strip():seq[key]+=line.strip().upper()
+    tax=pd.DataFrame(list(seq.items()),columns=['otu_id','sequence'])
+    tax.to_csv(out/'otu_sequences.csv',index=False)
     assert len(tax)==137 and len(files)==70
     seqs=tax.sequence.str.upper()
     full=collections.Counter()
@@ -58,10 +66,12 @@ def main(root):
             hits.append([d,n,sum(co.values()),*[short[k] if freq[k]==1 else 0 for k in tags]])
         a=pd.DataFrame(hits,columns=['date','raw','usable',*tax.otu_id]).groupby('date').sum()
         a.to_csv(out/f'itag_otu{length}.csv')
+
+def aggregate():
+    tax=pd.read_csv(base/'reconstructed/keren2020_otu_gtdb_taxonomy.csv')
+    for length in (120,140):
+        a=pd.read_csv(out/f'itag_otu{length}.csv',index_col='date')
         q=a[tax.otu_id].T.groupby(tax.set_index('otu_id').Genus).sum().T
-        data=q.div(a.usable,axis=0)
-        print(length,len(a),a.raw.sum(),a.usable.sum(),sum(v==1 for v in freq.values()),q.sum().sum())
-        for g in ['Brocadia','Agriterribacter','Paracoccus']:
-            print(g,q[g].sum(),(q[g]>0).sum(),spearmanr(data[g],data.Brocadia),spearmanr(data[g].diff()[1:],data.Brocadia.diff()[1:]))
-        data.to_csv(out/f'itag_relative{length}.csv')
+        q.div(a.usable,axis=0).to_csv(out/f'itag_relative{length}.csv')
+
 if __name__=='__main__':main(Path(sys.argv[1]))

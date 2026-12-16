@@ -14,7 +14,7 @@ def draw():
     a=pd.read_csv(R/'candidates.csv').sort_values('beta').reset_index(drop=True)
     f,(ax,b)=plt.subplots(1,2,figsize=(12,6),layout='constrained',gridspec_kw={'width_ratios':[1.35,1]})
     for k in [ax,b]:
-        k.set_ylim(-.65,19.7);k.set_yticks(range(20),a.genus if k==ax else ['']*20,fontsize=10)
+        k.set_ylim(-.65,len(a)-.3);k.set_yticks(range(len(a)),a.genus if k==ax else ['']*len(a),fontsize=10)
         k.tick_params(axis='y',length=0);k.grid(axis='y',color='#E6EDF0',lw=.8);k.set_axisbelow(True)
         k.axvline(0,color=navy,lw=.9)
     for j,r in a.iterrows():
@@ -31,7 +31,7 @@ def draw():
     a=a[a.beta<0].reset_index(drop=True)
     f,(ax,b)=plt.subplots(1,2,figsize=(11.6,4.7),layout='constrained')
     for k in (ax,b):
-        k.set_ylim(-1.25,6.55);k.set_yticks(range(7),a.genus if k==ax else ['']*7);k.tick_params(axis='y',length=0)
+        k.set_ylim(-1.25,len(a)-.45);k.set_yticks(range(len(a)),a.genus if k==ax else ['']*len(a));k.tick_params(axis='y',length=0)
         k.grid(axis='y',color='#E6EDF0');k.set_axisbelow(True);k.axvline(0,color=navy,lw=.9,ls='--')
         k.set_xlim(-.5,.12)
     for j,r in a.iterrows():
@@ -46,7 +46,9 @@ def draw():
     save('02_stability')
     pts=pd.read_csv(R/'points.csv');cc=pd.read_csv(R/'curves.csv')
     f,axes=plt.subplots(1,2,figsize=(11,4.6),layout='constrained')
-    for ax,g in zip(axes,['Tellurimicrobium','Hyphomicrobium_A']):
+    examples=[g for g in ['Tellurimicrobium','Hyphomicrobium_A'] if g in set(cc.genus)]
+    examples.extend(g for g in cc.genus.unique() if g not in examples)
+    for ax,g in zip(axes,examples[:2]):
         q=cc[cc.genus==g];p=pts[pts.genus==g]
         ax.axhline(0,color=gray);ax.axvline(0,color=gray)
         ax.scatter(p.x,p.partial,color='#7594AF',alpha=.47,s=16)
